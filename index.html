@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Consultation cardiologie · V329 · Consultation</title>
+<title>Consultation cardiologie · V337 · Consultation</title>
 
 <style data-archive-src="0">
 :root{--bg:#f6f7f9;--card:#fff;--tx:#1b2430;--mu:#5d6b7c;--bd:#d8dee6;--ac:#b3261e;--ac2:#fbeceb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -76,7 +76,7 @@ button{padding:7px 12px;border-radius:8px;border:1px solid var(--ac);background:
 :is(#pv,#doc-archive-preview)[data-d="ts"] .tsa-artery-line{padding-left:16px;text-indent:-12px;line-height:1.45!important;margin:4px 0!important}
 
 </style>
-<style data-archive-src="1" id="pg">@page{size:A4;margin:10mm}</style>
+<style data-archive-src="1" id="pg">@page{size:A5;margin:10mm}</style>
 <style data-archive-src="2" id="fnt">.pv[data-d=cr] p,.pv[data-d=cr] table,.pv[data-d=cr] td,.pv[data-d=cr] th{font-size:10pt;line-height:1.3}.pv[data-d=cr] p{margin:1px 0}.pv[data-d=cr] h3{font-size:10.5pt;margin:7px 0 2px}.pv[data-d=cr] .hospital-line,.pv[data-d=cr] .report-subtitle{font-size:9.5pt}.pv[data-d=cr] .hospital-name{font-size:11pt}.pv[data-d=cr] .report-title{font-size:14pt;margin-top:24px}.pv[data-d=cr] .hospital-head{padding-bottom:8px;margin-bottom:8px}.pv{font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif}.pv p,.pv table,.pv td,.pv th{font-size:11.5pt}.pv h3{font-size:12pt}.pv h2{font-size:14.5pt}.pv .h,.pv .hospital-line,.pv .report-subtitle{font-size:10.5pt}.pv .hospital-name{font-size:12pt}.pv .report-title{font-size:16pt}</style>
 <style data-archive-src="3" id="cardio-v363-validation-style">
 
@@ -1221,7 +1221,7 @@ body.v81-quick #form#form .ett-v80-row:has(>.ett-flow-active){display:grid!impor
 .v127-reminder{white-space:pre-line;margin:10px;padding:8px;border-inline-start:3px solid var(--ac)}
 .v127-read.pv{background:white;color:#111;max-height:45vh;overflow:auto;margin:6px 0;padding:8px}
 #v127-print{display:none}
-@page v127batch{size:A4;margin:10mm}
+@page v127batch{size:A5;margin:10mm}
 @media print{
  body.v127-printing>*:not(#v127-print){display:none!important}
  body.v127-printing #v127-print{display:block!important}
@@ -1613,9 +1613,52 @@ html body dialog.split233 .report233{display:none!important}
 }
 #tel327 .maj327 .qr327{padding-bottom:8px}
 </style>
+<style id="v330">
+/* V330 · écran 1920 × 1080. Sous 1600 px de large, rien ne change (téléphone et petits écrans compris). */
+@media screen and (min-width:1600px){
+:root{--right233:610px}
+/* menu latéral : un nom par ligne */
+html body dialog.consultation-page[open][class][class].has232.split233{padding-left:222px!important}
+html body .has232.split233 .nav232{width:222px}
+/* écran principal */
+html body .wrap{padding-left:14px!important;padding-right:14px!important;max-width:none!important}
+html:not(.foldHome236) body[data-view=both][data-view] .wrap{grid-template-columns:minmax(320px,1fr) var(--home234,calc(100% - 682px))!important}
+html:not(.foldHome236) body[data-view=both] #consult-workbench .tools236{margin-top:-36px!important;justify-content:flex-end;display:flex;pointer-events:none}
+html:not(.foldHome236) body[data-view=both] #consult-workbench .tools236>*{pointer-events:auto}
+html:not(.foldHome236) body[data-view=both] #consult-workbench :has(+.tools236){padding-right:100px}
+html body[data-view=both] .desk-grid button[id^=fiche-]{min-height:44px!important}
+/* examen clinique : une seule page */
+html body #clinical-window.une330 nav [data-sections]{display:none!important}
+html body #clinical-window.une330 main{display:flex!important;flex-direction:column;gap:7px;padding:6px 10px!important}
+html body #clinical-window.une330 main>details{flex:none}
+html body #clinical-window.une330 .sf326{gap:3px!important}
+html body #clinical-window.une330 .signes255 .l253,html body #clinical-window.une330 .signes255 .haut253{padding:3px 0!important}
+html body #clinical-window.une330 .clinical-exam-layout>.g{padding-top:4px!important;padding-bottom:4px!important}
+/* ETT de l'adulte : deux colonnes, cinétique sur toute la largeur */
+html body #ett-window.deux330 main{padding:6px 8px!important}
+html body #ett-window.deux330 #form{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:1px!important;gap:0 8px!important;align-items:start!important;max-width:none!important;margin:0!important;width:auto!important;padding:0!important}
+html body #ett-window.deux330 #form>details{min-width:0;margin:0!important;padding:0 10px 4px!important}
+html body #ett-window.deux330 #form .ett-sheet-title{margin:0!important;padding:5px 0!important;font-size:14.5px!important;min-height:0!important}
+html body #ett-window.deux330 #form>details>.g{padding:4px 0!important;gap:4px!important}
+html body #ett-window.deux330 #form .vd269,html body #ett-window.deux330 #form .cond276{gap:5px!important}
+html body #ett-window.deux330 #form input:not([type=checkbox]){min-height:30px!important;height:30px!important}
+html body #ett-window.deux330 #form button{min-height:29px!important;padding-top:3px!important;padding-bottom:3px!important}
+html body #ett-window.deux330 #form .valve259 button{padding-left:5px!important;padding-right:5px!important;font-size:12.5px!important}
+html body #ett-window.deux330 #form .valve259 .ett-sheet-title{white-space:nowrap}
+html body #ett-window.deux330 .fonction269{grid-template-columns:auto auto 1fr!important;gap:14px!important}
+html body #ett-window.deux330 #bull{gap:6px!important}
+html body #ett-window.deux330 #bull figure{padding:4px!important}
+html body #ett-window.deux330 #bull figure svg,html body #ett-window.deux330 #bull figure>div{height:138px!important}
+html body #ett-window.deux330 #bull>:not(.l3-bar):not(.l3-views){padding:5px 10px!important;font-size:12.5px!important}
+html body #ett-window.deux330 #form .vg270 input:not([type=checkbox]){width:54px!important;padding-left:8px!important}
+html body #ett-window.deux330 #form .vg270 .ett-v80-row{column-gap:10px!important}
+html body #clinical-window.une330 main{padding:3px 10px!important;gap:5px}
+}
+</style>
+<style id="v331">.pc330{border:1px solid var(--ac);border-radius:10px;padding:10px 12px;margin-bottom:8px}.pc330 .note327{margin:4px 0 8px}</style>
 </head>
 <body>
-<header><h1>Consultation cardiologie · V329 · Consultation</h1><p>Établissement public hospitalier d’Aoulef · Service de médecine interne / Cardiologie</p></header>
+<header><h1>Consultation cardiologie · V337 · Consultation</h1><p>Établissement public hospitalier d’Aoulef · Service de médecine interne / Cardiologie</p></header>
 <div class="wrap">
 <div class="fm">
 <div class="storage-actions"><button type="button" class="s" id="week-access">À revoir cette semaine</button></div><details id="dossiers"><summary>Dossiers enregistrés</summary><div class="g"><div class="w"><input id="q" placeholder="Nom, date de naissance ou n° de dossier" aria-label="Rechercher par nom, date de naissance ou numéro de dossier"><select id="fl" style="margin-top:6px"><option value="">Tous les dossiers</option><option value="soon">Suivis à venir (30 jours)</option><option value="late">Suivis à revoir / dates passées</option></select></div><div class="w bar"><button onclick="save()">Enregistrer ce dossier</button><button class="s" onclick="reconsult()">Nouveau contrôle</button><button class="s" onclick="exportAll()">Exporter (JSON)</button><button class="s" onclick="$('imp').click()">Importer</button><input type="file" id="imp" accept=".json,.txt" style="display:none" onchange="importAll(this)"></div></div><div id="storage-info" role="status"></div><div id="liste"><div class="pt">Sauvegarde en cours de connexion…</div></div></details>
@@ -1651,7 +1694,7 @@ const S=[
 S[S.length-1].f[0]=x('medn0');S[S.length-1].f.shift();
 const CTYPES=['Certificat de bonne santé','Certificat de non-contre-indication au sport','Certificat d’aménagement de poste de travail','Certificat de reprise du travail','Certificat de dispense (sport, éducation physique)','Attestation de consultation','Certificat d’aptitude au voyage'];
 S[S.length-1].f.push(s('ct_t','Autre certificat : type',CTYPES),x('ct_obj','Autre certificat : destinataire, activité ou destination'),x('ct_dur','Autre certificat : durée ou validité (ex. : 3 mois)'),d_('ct_deb','Autre certificat : date de début ou de reprise'),d_('ct_fin','Autre certificat : date de fin (facultatif)'),c('ct_exam','Autre certificat : éléments de l’examen',['Examen clinique','ECG de repos','Échocardiographie transthoracique','Épreuve d’effort','Holter ECG','Mesure ambulatoire de la pression artérielle']),c('ct_amen','Autre certificat : aménagements ou restrictions (poste, reprise)',['Port de charges limité (précisions ci-dessous)','Station debout prolongée à éviter','Efforts physiques intenses à éviter','Travail en hauteur à éviter','Conduite d’engins ou de véhicules lourds à éviter','Travail de nuit ou horaires décalés à éviter','Exposition à une chaleur ou un froid intense à éviter','Pauses fréquentes autorisées','Poste assis privilégié','Horaires aménagés ou temps partiel','Situations de stress professionnel intense à éviter']),s('ct_sp','Sport : décision',['Pas de contre-indication cardiovasculaire décelée','Contre-indication temporaire','Contre-indication définitive']),s('ct_niv','Sport : niveau',['Loisir','Compétition']),s('ct_port','Bonne santé : portée',['Sur le plan cardiovasculaire','Sur le plan général']),s('ct_avis','Certificat : avis médical',['Examen satisfaisant','Réserves à préciser','Pas de contre-indication','Voyage à différer']),s('arr_sortie','Arrêt de travail : sorties',['Autorisées','Non autorisées']),s('ct_mode','Voyage : transport',['En avion','Par voie terrestre','Par voie maritime']),a('ct_note','Autre certificat : précisions libres (ajoutées au certificat)'));
-S[S.length-1].f.push(s('am_l','Auto-mesure : langue de la fiche',['Arabe','Français']),s('am_n','Auto-mesure : mesures par jour',['1','2','3','4','5','6']),n('am_j','Auto-mesure : nombre de jours','jours'),d_('am_dt','Auto-mesure : date de début (facultatif)'),s('am_b','Auto-mesure : bras',['Un seul bras','Les deux bras']),s('am_bs','Auto-mesure : bras à mesurer (si un seul)',['Droit','Gauche','Indiqué par le médecin']),s('am_fc','Auto-mesure : fréquence cardiaque',['Avec FC','Sans FC']),s('am_p','Auto-mesure : poids quotidien',['Sans poids','Avec poids']),s('am_d','Auto-mesure : diurèse quotidienne',['Sans diurèse','Avec diurèse']),s('am_c','Auto-mesure : consignes',['Avec consignes','Sans consignes']));
+S[S.length-1].f.push(s('am_l','Auto-mesure : langue de la fiche',['Arabe','Français']),s('am_n','Auto-mesure : mesures par jour',['1','2','3','4','5','6']),n('am_j','Auto-mesure : nombre de jours','jours'),d_('am_dt','Auto-mesure : date de début (facultatif)'),s('am_deb','Auto-mesure : quand',['Dès le jour de consultation','Les jours avant le prochain rendez-vous']),s('am_b','Auto-mesure : bras',['Un seul bras','Les deux bras']),s('am_bs','Auto-mesure : bras à mesurer (si un seul)',['Droit','Gauche','Indiqué par le médecin']),s('am_fc','Auto-mesure : fréquence cardiaque',['Avec FC','Sans FC']),s('am_p','Auto-mesure : poids quotidien',['Sans poids','Avec poids']),s('am_d','Auto-mesure : diurèse quotidienne',['Sans diurèse','Avec diurèse']),s('am_c','Auto-mesure : consignes',['Avec consignes','Sans consignes']));
 S[S.length-1].f.push(x('ctl_json','Contrôle prévu (données internes)'),x('rdv325','Rendez-vous (données internes)'));
 /* V84 : stockage des contrôles rapides dans chaque consultation (format V78 conservé). */
 S[S.length-1].f.push(x('ctl_visits','Contrôles rapides (données internes)'),x('ctype','Nature de la consultation (données internes)'));
@@ -1743,9 +1786,9 @@ S.splice(S.findIndex(z=>z.t==='Bilan biologique'),0,{t:'Examen clinique : auscul
   c('ek_es','Extrasystoles',['ESA','ESV']),s('ek_axe','Axe du QRS',['Normal','Gauche','Droit']),n('ek_axd','Axe du QRS en degrés','°'),c('ek_hyp','Hypertrophies',['HVG','HAG']),
   s('ek_cond','Conduction',['Normale']),n('ek_pr','PR','ms'),n('ek_qrs','Durée du QRS','ms'),s('ek_bav','Bloc auriculoventriculaire',['BAV 1','BAV 2','BAV 3']),c('ek_bloc','Blocs de branche et hémiblocs',['BBG','BBD','HBAG','HBPG']),
   s('ek_rep','Repolarisation',['Normale']),c('ek_st','Anomalies de la repolarisation',['Sus-ST','Sous-ST','Onde T négative']),
-  c('ek_sus','Territoire du sus-ST',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_sous','Territoire du sous-ST',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_t','Territoire de l’onde T',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
-  s('ek_q','Onde Q pathologique',['Absente','Présente']),c('ek_qt','Territoire de l’onde Q',['Antérieur','Septal','Inférieur','Latéral','Diffus']),s('ek_sf','Forme du sus-ST',['Convexe','Concave']),n('ek_smm','Amplitude du sus-ST','mm'),s('ek_mir','Miroir',['Présent','Absent']),c('ek_mirt','Territoire du miroir',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
-  s('ek_of','Forme du sous-ST',['Horizontal','Descendant','Ascendant','En cupule']),s('ek_tf','Onde T',['Plate','Biphasique','Ample et pointue']),s('ek_u','Onde U',['Présente']),c('ek_tx','Autres aspects de l’onde T',['Plate','Biphasique','Ample et pointue']),c('ek_tpl','Territoire des ondes T plates',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_tbi','Territoire des ondes T biphasiques',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_tam','Territoire des ondes T amples',['Antérieur','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
+  c('ek_sus','Territoire du sus-ST',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_sous','Territoire du sous-ST',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_t','Territoire de l’onde T',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
+  s('ek_q','Onde Q pathologique',['Absente','Présente']),c('ek_qt','Territoire de l’onde Q',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Diffus']),s('ek_sf','Forme du sus-ST',['Convexe','Concave']),n('ek_smm','Amplitude du sus-ST','mm'),s('ek_mir','Miroir',['Présent','Absent']),c('ek_mirt','Territoire du miroir',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
+  s('ek_of','Forme du sous-ST',['Horizontal','Descendant','Ascendant','En cupule']),s('ek_tf','Onde T',['Plate','Biphasique','Ample et pointue']),s('ek_u','Onde U',['Présente']),c('ek_tx','Autres aspects de l’onde T',['Plate','Biphasique','Ample et pointue']),c('ek_tpl','Territoire des ondes T plates',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_tbi','Territoire des ondes T biphasiques',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),c('ek_tam','Territoire des ondes T amples',['Antérieur','Antérieur étendu','Septal','Inférieur','Latéral','Postérieur','Ventricule droit','Diffus']),
   s('ek_sec','Repolarisation secondaire',['BBG','BBD','HVG','Électro-entraînement']),s('ek_cmp','Comparaison à l’ECG précédent',['Nouveau','Ancien','Inconnu']),
   c('ek_asp','Aspect évocateur',['Repolarisation précoce','Péricardite','Brugada type 1','Wellens','de Winter','Effet digitalique','Hypokaliémie','Hyperkaliémie']),x('ek_autre','Autre anomalie ECG')]});
 S.splice(S.findIndex(z=>z.t==='Doppler TSA – Conclusion'),0,{t:'Doppler TSA – Plaques et schéma',nocr:1,f:[x('ts_pl_json','Plaques (données internes)'),x('ts_pl_sides','Axes individualisés (données internes)')]});
@@ -4033,7 +4076,7 @@ const DEC308=[
  ['trait','Traitement','Traitement',[['Poursuivre'],['Ajouter'],['Modifier la dose'],['Arrêter'],['Pas de traitement']]],
  ['exam','Examens','Examens à faire',[['Bilan'],['ECG de contrôle'],['ETT'],['Holter ECG'],['MAPA'],['Épreuve d’effort'],['Coroscanner'],['IRM cardiaque']]],
  ['orient','Orientation','Orientation',[['Coronarographie'],['Rythmologue'],['Chirurgie cardiaque'],['Autre spécialiste'],['Hospitalisation'],['Urgence']]],
- ['apt','Aptitude','Aptitude',[['Chirurgie : pas de CI','Pas de contre-indication cardiaque à la chirurgie'],['Sport : pas de CI','Pas de contre-indication cardiaque au sport'],['Travail : pas de CI','Pas de contre-indication cardiaque au travail'],['CI temporaire','Contre-indication temporaire']]],
+ ['apt','Aptitude','Aptitude',[['Chirurgie : pas de CI','Pas de contre-indication cardiaque à la chirurgie'],['Chirurgie et AG : pas de CI','Pas de contre-indication cardiaque à la chirurgie ni à l’anesthésie générale'],['Sport : pas de CI','Pas de contre-indication cardiaque au sport'],['Travail : pas de CI','Pas de contre-indication cardiaque au travail'],['CI temporaire','Contre-indication temporaire']]],
  ['suivi','Suivi','Suivi',[['1 mois','Revoir dans 1 mois'],['3 mois','Revoir dans 3 mois'],['6 mois','Revoir dans 6 mois'],['1 an','Revoir dans 1 an'],['Au besoin','Revoir au besoin']]]
 ];
 function lireDec308(brut){
@@ -4313,8 +4356,9 @@ const sig=()=>[];
 function endDate(){const s=v('arrd'),j=nm('arrj');if(!s||!(j>0))return['',''];const d=new Date(s+'T00:00:00Z'),e=new Date(d);e.setUTCDate(e.getUTCDate()+j-1);const r2=new Date(d);r2.setUTCDate(r2.getUTCDate()+j);return[e.toISOString().slice(0,10),r2.toISOString().slice(0,10)]}
 /* V273 · bilans par modèles. Un modèle = une ligne : [groupe, nom, analyses, proposé si…] */
 const BIO273=[
- ['Courant',['NFS','Glycémie à jeun','HbA1c','Créatinine / DFG','Urée','Ionogramme sanguin','Calcémie','Magnésémie','Bilan hépatique (ASAT, ALAT)','Uricémie','CRP','VS','TSH','Vitamine D (25-OH)','RAC urinaire','ECBU']],
- ['Cœur et lipides',['Bilan lipidique (CT, LDL, HDL, TG)','Lipoprotéine (a)','NT-proBNP','Troponine','CPK','D-dimères']],
+ ['Courant',['NFS','Glycémie à jeun','HbA1c','Créatinine / DFG','Urée','Bilan lipidique (CT, LDL, HDL, TG)','Ionogramme sanguin','Bilan hépatique (ASAT, ALAT)','TSH','RAC urinaire','Uricémie','CRP']],
+ ['Autres',['Calcémie','Magnésémie','VS','Vitamine D (25-OH)','ECBU']],
+ ['Cœur',['Lipoprotéine (a)','NT-proBNP','Troponine','CPK','D-dimères']],
  ['Sang',['INR','TP / TCA','Fibrinogène','Groupage ABO-Rhésus','Ferritine','Saturation de la transferrine']],
  ['Spécialisé',['Rapport aldostérone / rénine','Métanéphrines','Digoxinémie','ASLO','Hémocultures','Chaînes légères libres','Immunofixation sérique et urinaire']]];
 const L273='Bilan lipidique (CT, LDL, HDL, TG)',H273='Bilan hépatique (ASAT, ALAT)',CR273='Créatinine / DFG',IO273='Ionogramme sanguin',GL273='Glycémie à jeun',SAT273='Saturation de la transferrine';
@@ -4406,18 +4450,21 @@ function remarque323(){
 }
 const DOCS={
 cr:{n:'Compte rendu',f:cr},
-ord:{n:'Ordonnance',pg:'a5',f:()=>[...($('dv')?.checked?[['p','Date : '+fr(v('dc')),null,{size:13,bold:true}]]:[]),['T','ORDONNANCE',null,{size:20,center:true}],['p',civ()+' '+v('nom')+(PED()&&v('q_age')?' — '+v('q_age'):v('age')?' — '+v('age')+' ans':''),null,{size:14,bold:true,center:true}],['tblx',{w:[.42,.29,.29],r:groupedPrescriptionRows(ORD)}],...sig()]},
+ord:{n:'Ordonnance',pg:'a5',f:()=>[...($('dv')?.checked?[['p','Date : '+fr(v('dc')),null,{size:13,bold:true}]]:[]),['T','ORDONNANCE',null,{size:20,center:true}],['p',civ()+' '+v('nom')+(PED()&&v('q_age')?' — '+v('q_age'):v('age')?' — '+v('age')+' ans':''),null,{size:14,bold:true,center:true}],['tblx',{w:[.42,.29,.29],r:groupedPrescriptionRows(typeof rows332==='function'?rows332(ORD):ORD)}],...sig()]},
 chr:{n:'Cert. maladie chronique',f:()=>[['T','Certificat médical attestant d’une maladie chronique'],['p','Date : '+fr(v('dc'))],['p','Je soussigné(e), '+mdn()+', certifie avoir examiné ce jour '+pat()+', et que son état de santé est lié à '+(plurielChron272()?'des affections chroniques':'une affection chronique')+' : '+(texteChron272()||'………………')+'.'],['p',(plurielChron272()?'Ces affections nécessitent':'Cette affection nécessite')+' un suivi médical régulier et un traitement au long cours.'],['p','Certificat établi à la demande de l’intéressé(e) et remis en main propre pour servir et valoir ce que de droit.'],...sig()]},
 arr:{n:'Arrêt de travail',f:()=>{const[e,rp]=endDate();return[['T','Certificat d’arrêt de travail'],['p','Date : '+fr(v('dc'))],['p','Je soussigné(e), '+mdn()+', certifie que l’état de santé de '+pat()+' nécessite un arrêt de travail de '+(v('arrj')||'…')+(nm('arrj')>1?' jours':nm('arrj')===1?' jour':' jour(s)')+', à compter du '+(fr(v('arrd'))||'……')+(e?' jusqu’au '+fr(e)+' inclus':'')+'.'],...(rp?[['p','Reprise prévue le '+fr(rp)+', sauf prolongation.']]:[]),...(v('arr_sortie')?[['p','Sorties '+v('arr_sortie').toLowerCase()+'.']]:[]),...sig()]}},
 bio:{n:'Bilan biologique',f:()=>{
  const requested=[...Array.from(document.querySelectorAll('[data-g="bio"]:checked'),box=>box.value),...v('bioa').split('\n').map(q=>q.trim()).filter(Boolean)];
  return [['T','Bilan biologique'],['p','Date : '+fr(v('dc')||v('bio_date'))],['p','Patient : '+pat()],
   ...(requested.length?[['h','Examens à pratiquer'],...requested.map(q=>['p','• '+q])]:[]),...remarque323(),
-  ...(v('bio_rens').trim()?[['h','Renseignements cliniques'],...v('bio_rens').split('\n').map(q=>q.trim()).filter(Boolean).map(q=>['p',q])]:[]),...sig()];
+  ...(v('bio_rens_ok')&&v('bio_rens').trim()?[['h','Renseignements cliniques'],...v('bio_rens').split('\n').map(q=>q.trim()).filter(Boolean).map(q=>['p',q])]:[]),...sig()];
 }},
 let:{n:'Lettre d’orientation',f:()=>[['T',letterTitle()],['p','Date : '+fr(v('dc'))],...(v('dest')?[['p','À l’attention de '+v('dest')]]:[]),...letterRows(v('letter_manual')?v('letter_body'):referralDraft()),...sig()]}};
+const bilanDemande336=()=>!!(document.querySelector('[data-g="bio"]:checked')||v('bioa').trim());
 function documentReceipts(){
- try{const entries=JSON.parse(v('document_receipts')||'{}');return entries&&typeof entries==='object'&&!Array.isArray(entries)?entries:{}}catch{return {}}
+ try{const entries=JSON.parse(v('document_receipts')||'{}');if(!entries||typeof entries!=='object'||Array.isArray(entries))return {};
+  if('bio' in entries&&!bilanDemande336()&&!window.cardioRichDocument?.body('bio')?.textContent.trim())delete entries.bio;
+  return entries}catch{return {}}
 }
 /* ===== V223 : lettres d’orientation spécifiques =====
    Chaque type d’orientation (scintigraphie, coroscanner, diabétologie, néphrologie…) compose sa propre lettre :
@@ -5404,12 +5451,13 @@ const AMT={
   end:['En cas de malaise, de douleur thoracique, de gêne respiratoire ou de symptôme inhabituel, consulter sans attendre.','Apporter cette fiche à la prochaine consultation.'],
   foot:fc=>'PAS : pression systolique (le chiffre le plus haut) ; PAD : pression diastolique (le chiffre le plus bas), en mmHg.'+(fc?' FC : fréquence cardiaque, en battements par minute.':'')}};
 const lire325=k=>v(k);
+const avant332=J=>{let p=null;try{p=JSON.parse(v('ctl_json')||'null')}catch{}const rdv=p?.d||v('ctrl');if(!rdv)return '';const x=new Date(rdv+'T12:00:00Z');x.setUTCDate(x.getUTCDate()-J);return x.toISOString().slice(0,10)};
 const amDoc=(language=v('am_l'),autre325)=>{
  const v=autre325||lire325;
  const T=language==='Français'?AMT.fr:AMT.ar,o=T.rtl?'rtl':undefined,
   M=Math.min(6,Math.max(1,parseInt(v('am_n'))||2)),J=Math.min(31,Math.max(1,Math.round(autre325?7:nm('am_j'))||7)),
   two=v('am_b')==='Les deux bras',fc=v('am_fc')!=='Sans FC',po=v('am_p')==='Avec poids',di=v('am_d')==='Avec diurèse',cs=v('am_c')!=='Sans consignes',
-  side=(v('am_bs')||'Indiqué par le médecin'),start=v('am_dt'),H={
+  side=(v('am_bs')||'Indiqué par le médecin'),start=!autre325&&/avant le prochain/.test(v('am_deb'))?avant332(J):v('am_dt'),H={
  date:'اليوم',mo:'الفترة',h:'الساعة',
  s:'الانقباضي\nPAS\n(mmHg)',d:'الانبساطي\nPAD\n(mmHg)',
  D:'\nأيمن (D)',G:'\nأيسر (G)',fc:'النبض\nFC',
@@ -5505,6 +5553,7 @@ DOCS.rdv.f=feuilleRdv273;
    Textes à faire relire par le médecin. Sources : RCP Coumadine (ANSM, oubli 8 h), guide EHRA 2021 (AOD),
    Heart Failure Matters et consensus HFA 2024, ESC 2023 (SCA, endocardite, diabète), ESC 2024 (HTA, coronaire), ESC 2021 (prévention). */
 const JOUR303='cardio.jour303',RDV303='cardio.rdv303';
+const INF332={inf_ecg:['ECG','ECG 12 dérivations','fait à @ h @'],inf_pa:['PA','PA (bras droit / gauche)','@ / @ mmHg'],inf_taille:['Taille','Taille','@ cm'],inf_poids:['Poids','Poids','@ kg']};
 const jour303=()=>{const n=parseInt(localStorage.getItem(JOUR303),10);return n>=0&&n<=6?n:4};
 const C303={
  urg:['Urgences','توجّه فوراً إلى الاستعجالات',['ألم في الصدر، ضيق في التنفس أو إغماء.','ضعف مفاجئ في ذراع أو رجل، اعوجاج الفم أو صعوبة في الكلام.']],
@@ -5566,14 +5615,14 @@ function feuille303(){
   enfant=PED();
  for(const t of L){const m=/^(?:نتيجة|نتائج)\s+(.+)$/.exec(t);(m?examens:reste).push(m?m[1].replace(/^الفحص المطلوب:\s*/,''):t)}
  const aFaire=examens.length||reste.some(t=>/تخطيط|صورة|رأي|تقرير/.test(t));
- const B=[['T','موعد الفحص القادم','rtl'],['p','الاسم : '+(v('nom')||'………………'),'rtl'],
+ const B=[['T','موعد الفحص','rtl'],['p','الاسم : '+(v('nom')||'………………'),'rtl'],
   ['h',libre?(date?'حوالي '+date:delaiAr260(P.dl)||'……/……/………'):(date||'……/……/………'),'rtl']];
- B.push(['p',libre?'يُرجى الحضور أو الاتصال قبل أسبوع تقريباً لتحديد يوم الموعد بدقة.':'الساعة : ………………','rtl']);
+ if(libre)B.push(['p','يُرجى الحضور أو الاتصال قبل أسبوع تقريباً لتحديد يوم الموعد بدقة.','rtl']);
  const apporter=['هذه الورقة',...reste];
  if(examens.length)apporter.push((examens.length>1?'نتائج : ':/^التحاليل/.test(examens[0])?'نتائج ':'نتيجة ')+examens.join('، '));
  B.push(['p','أحضر معك : '+apporter.join('، ')+'.','rtl']);
  if(aFaire)B.push(['p','قم بالفحوص المطلوبة قبل يوم الموعد.','rtl']);
- const cs=choix303(),bloc=(titre,l)=>{if(l.length)B.push(['h',titre,'rtl'],...l.map(x=>['p','• '+x,'rtl']))},l=k=>cs[k]?C303[k][2]:[];
+ const debut=B.length,cs=choix303(),bloc=(titre,l)=>{if(l.length)B.push(['h',titre,'rtl'],...l.map(x=>['p','• '+x,'rtl']))},l=k=>cs[k]?C303[k][2]:[];
  const ordo=(typeof ORD!=='undefined'?ORD:[]).map(o=>String(o.n||'')).join(' '),aspirine=/asp[ié]|kardégic|kardegic|acide ac[ée]tylsal/i.test(ordo);
  for(const k of ['avk','aod1','aod2']){const x=l(k).map(t=>aspirine&&t==='لا تأخذ مضادات الالتهاب أو الأسبرين.'?'لا تأخذ مضادات الالتهاب.':t);if(x.length)x.push('براز أسود، دم في البول أو تقيؤ دم، صدمة على الرأس : توجّه إلى الاستعجالات.','قبل علاج الأسنان أو أي عملية، أخبر الطبيب أنك تتناول هذا الدواء.');bloc(C303[k][1],x)}
  bloc(C303.aap[1],l('aap'));
@@ -5585,7 +5634,10 @@ function feuille303(){
  bloc('نصائح صحية',sante);
  if(enfant&&cs.par!==false){const x=feuilleParents287(),fin=x.findIndex(b=>b[1]==='الموعد القادم');B.push(...x.slice(2,fin<0?x.length:fin))}
  else if(cs.urg)bloc(C303.urg[1],enfant?C303.urg[2].slice(0,1):C303.urg[2]);
- return B;
+ const conseils=B.splice(debut).map(x=>[x[0],x[1],x[2],{cons334:1}]),p='…………';
+ const lignes=Object.keys(INF332).filter(k=>cs[k]).flatMap(k=>k==='inf_pa'?['droit','gauche'].map(c=>['☐ PA bras '+c,p+' / '+p+' mmHg']):[['☐ '+INF332[k][1],INF332[k][2].replace(/@/g,p)]]);
+ if(lignes.length)B.push(['p','قبل الدخول إلى الطبيب، قدّم هذه الورقة للممرض.','rtl'],['h','À faire par l’infirmier avant la consultation',null,{inf334:'titre'}],['tblx',{w:[.48,.52],r:lignes},null,{inf334:'table'}],['p','Remarque : ……………………………………………………………',null,{inf334:'rem'}]);
+ return B.concat(conseils);
 }
 DOCS.rdv.f=feuille303;DOCS.rdv.n='Rendez-vous et conseils (arabe)';
 /* V287 · conseils aux parents, A5, en arabe */
@@ -6662,7 +6714,7 @@ function blocs288(origine,doc){
   const i=B.findIndex(b=>b[0]==='tblx');
   /* au-delà de 6 médicaments, on resserre pour rester sur une page A5 */
   const serre=ORD.filter(o=>o.n).length>6;
-  if(i>=0)B.splice(i,1,...ORD.filter(o=>o.n).flatMap(o=>{
+  if(i>=0)B.splice(i,1,...(typeof rows332==='function'?rows332(ORD):ORD).filter(o=>o.n).flatMap(o=>{
    /* la durée (QSP, boîtes) va à l'extrême droite, même quand elle a été tapée à la suite de la posologie */
    let dir=prescriptionDirections(o),duree=[o.t,o.q?'Qté : '+o.q:''].filter(Boolean).join(' — ');
    const m=/[\s—–,;-]*\b(qsp\b.*|\d+\s*bo[iî]tes?)\s*$/i.exec(dir);
@@ -6791,7 +6843,25 @@ function tete293(B,doc){
  return [['tblx',{tete:true,w:[.66,.34],r}],...R];
 }
 const tableau293=q=>'<table class="prescription-table '+(q.tete?'tete293':'deux293')+'"><tbody>'+q.r.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+/* V336 · titre en arabe, pour que le patient reconnaisse ses documents. Textes à valider par le médecin. */
+const TITRES336={cr:'تقرير طبي',crConclETT:'تقرير طبي',ord:'وصفة طبية',bio:'طلب تحاليل طبية',let:'رسالة توجيه طبية',arr:'شهادة توقف عن العمل',chr:'شهادة مرض مزمن',am:'قياس ضغط الدم في المنزل',
+ ett:'تقرير فحص القلب بالصدى',ts:'تقرير دوبلر شرايين الرقبة',tv:'تقرير دوبلر أوردة الرقبة',mia:'تقرير دوبلر شرايين الأطراف السفلية',miv:'تقرير دوبلر أوردة الأطراف السفلية',ctlr:'تقرير فحص المراقبة',fu:'تقرير فحص المراقبة'};
+const CERT336=['شهادة صحة جيدة','شهادة طبية لممارسة الرياضة','شهادة تكييف منصب العمل','شهادة استئناف العمل','شهادة إعفاء من الرياضة','شهادة حضور فحص طبي','شهادة طبية للسفر'];
+function titreAr336(doc,titre){
+ if(/[\u0600-\u06ff]/.test(titre||''))return '';
+ return doc==='ct'?CERT336[CTYPES.indexOf(v('ct_t')||CTYPES[0])]||'':TITRES336[doc]||'';
+}
 function documentBlocksHTML(blocs,doc){
+ const h=documentBlocksHTML335(blocs,doc),t=blocs.find(b=>b[0]==='T'),ar=t&&!h.includes('ar336')?titreAr336(doc,t[1]):'';
+ return ar?h.replace('</h2>','<br><span class="ar336" dir="rtl">'+ar+'</span></h2>'):h;
+}
+function documentBlocksHTML335(blocs,doc){
+ if(doc==='rdv'&&blocs.some(b=>b[3]?.cons334||b[3]?.inf334)){
+  const brut=documentBlocksHTMLBrut,de=k=>blocs.find(b=>b[3]?.inf334===k),T=de('table'),cons=blocs.filter(b=>b[3]?.cons334);
+  let h=brut(blocs.filter(b=>!b[3]?.cons334&&!b[3]?.inf334),doc);
+  if(T)h+='<h4>'+esc(de('titre')[1])+'</h4><table class="inf325">'+T[1].r.map(r=>'<tr><td><i></i>'+esc(r[0].replace(/^☐ /,''))+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><p class="rem325">'+esc(de('rem')[1])+'</p>';
+  return h+(cons.length?'<div class="cons334" dir="rtl">'+brut(cons,doc)+'</div>':'');
+ }
  if(EXAMENS293.includes(doc))try{return examen293(blocs,doc)}catch(e){console.error('Mise en page du document',e);return documentBlocksHTMLBrut(blocs,doc)}
  const fin=blocs.filter(b=>b[3]?.sig);
  if(fin.length&&(doc==='cr'||doc==='crConclETT'))return documentBlocksHTML(blocs.filter(b=>!b[3]?.sig),doc)+documentBlocksHTMLBrut(fin,doc);
@@ -6933,7 +7003,7 @@ function onePageScale(el,paper,format=DOCS[paper]?.pg){
 window.addEventListener('beforeprint',()=>{
  for(const el of document.querySelectorAll('#pv,#doc-archive-preview,#v127-print>.pv')){
   const paper=el.dataset.d;
-  if(!['let','chr','arr','ct','ord'].includes(paper)||!el.firstElementChild)continue;
+  if(!['let','chr','arr','ct','ord','ctlr'].includes(paper)||!el.firstElementChild)continue;
   el.style.zoom=onePageScale(el,paper,el.closest('#v127-print')?(el.dataset.f||'a4'):undefined);
  }
 });
@@ -6942,7 +7012,6 @@ window.addEventListener('afterprint',()=>{for(const el of document.querySelector
 function imprimer291(){
   const lot=document.body.classList.contains('v127-printing'),page=document.getElementById('pg'),avant=page.textContent;
   const a5=lot?!!document.querySelector('#v127-print>[data-f=a5]'):/size:\s*A5/.test(avant),f=a5?'A5':'A4';
-  if(!confirm('Mettez du papier '+f+' dans l’imprimante.\n\nDans la fenêtre d’impression, format du papier : '+f+'.'))return false;
   if(lot){page.textContent='@page{size:'+f+';margin:10mm}';addEventListener('afterprint',()=>{page.textContent=avant},{once:true})}
   window.print();return true;
 }
@@ -7158,7 +7227,7 @@ if(t==='p'&&(layout?.runs||layout?.flags||(paper==='cr'||paper==='crConclETT')&&
 }
 if(layout?.gap)y+=layout.gap*.26;if(layout?.suite&&y+14>H-m)tourner();
 P.setFont('helvetica',bold?'bold':'normal').setFontSize(sz);
-const ls=P.splitTextToSize(q,W-2*m);if(t=='h')y+=2;ls.forEach(l=>{if(y>H-m){tourner();P.setFont('helvetica',bold?'bold':'normal').setFontSize(sz)}if(t=='T'||t=='legend'||layout?.center)P.text(l,W/2,y,{align:'center'});else if(layout?.right)P.text(l,W-m,y,{align:'right'});else P.text(l,m,y);y+=sz*0.42+1.1});y+=t=='T'?3:0.8};
+const ls=P.splitTextToSize(q,W-2*m);if(t=='h')y+=2;ls.forEach(l=>{if(y>H-m){tourner();P.setFont('helvetica',bold?'bold':'normal').setFontSize(sz)}if(t=='T'||t=='legend'||layout?.center)P.text(l,W/2,y,{align:'center'});else if(layout?.right)P.text(l,W-m,y,{align:'right'});else P.text(l,m,y);y+=sz*0.42+1.1});if(t=='T'&&titreAr336(paper,q)){P.text(titreAr336(paper,q),W/2,y+.6,{align:'center'});y+=sz*0.42+1.7}y+=t=='T'?3:0.8};
 /* Une page commence toujours par un titre : une section qui ne tient pas dans la place restante passe à la page suivante. */
 const fits=(section,from)=>{
  const real={},keep=y;let turned=false;
@@ -7173,7 +7242,7 @@ for(const block of documentBlocks){
 }
 if(sections.length>1&&!sections[0].some(b=>b[0]==='h'||b[0]==='T'))sections.splice(0,2,[...sections[0],...sections[1]]);
 if(['chr','arr','ct','ord','bio','let','fu','am'].includes(paper)){const i=documentBlocks.findIndex(b=>b[0]==='T');if(i>=0){
- documentBlocks.slice(0,i).forEach(drawBlock);const reste=documentBlocks.slice(i),haut=y,real={};let tourne=false;
+ const i2=['ord','rdv'].includes(paper)?i+1:i;documentBlocks.slice(0,i2).forEach(drawBlock);const reste=documentBlocks.slice(i2),haut=y,real={};let tourne=false;
  for(const k of ['text','line','rect','addImage','addPage']){real[k]=P[k];P[k]=k==='addPage'?()=>{tourne=true}:()=>{}}
  reste.forEach(drawBlock);const bas=y;Object.assign(P,real);y=haut+(tourne?0:Math.max(0,(H-m-bas)/2));reste.forEach(drawBlock);return P}}
 for(const section of sections){
@@ -8133,7 +8202,7 @@ function unite310(o){const x=String(o.d||'');return /gél/i.test(x)?'gél':/sach
  const fermer=()=>{boite.hidden=true;champ=null;rang=-1};
  const marquer=()=>[...boite.children].forEach((x,k)=>{x.classList.toggle('vise',k===rang);x.setAttribute('aria-selected',k===rang)});
  function ouvrir(c){
-  const o=ORD[+c.closest('tr').querySelector('[data-c="freq"]').dataset.i];if(!o)return;
+  const o=c.closest('#hta-rx')?{d:c.closest('.rx332').querySelector('[data-rx-key="d"]').value}:ORD[+c.closest('tr').querySelector('[data-c="freq"]').dataset.i];if(!o)return;
   const hote=c.closest('dialog')||document.body;if(boite.parentElement!==hote)hote.append(boite);
   boite.inert=false;champ=c;rang=-1;
   const u=unite310(o),l=['½','1','1½','2'].map(x=>[x,x+' '+u]);if(c.value)l.push(['','Effacer']);
@@ -8143,7 +8212,7 @@ function unite310(o){const x=String(o.d||'');return /gél/i.test(x)?'gél':/sach
   boite.style.left=Math.max(4,Math.min(r.left,innerWidth-boite.offsetWidth-4))+'px';boite.style.top=(bas?r.bottom+2:Math.max(4,r.top-h-2))+'px';
  }
  function choisir(x){const c=champ;fermer();if(!c)return;c.value=x;c.dispatchEvent(new Event('input',{bubbles:true}))}
- const est=e=>e.target.matches?.('#ordT .q310');
+ const est=e=>e.target.matches?.('#ordT .q310,#hta-rx .q310');
  document.addEventListener('focusin',e=>{if(est(e))ouvrir(e.target);else fermer()});
  document.addEventListener('focusout',e=>{if(est(e))fermer()});
  document.addEventListener('click',e=>{if(est(e)&&boite.hidden)ouvrir(e.target)});
@@ -8433,7 +8502,7 @@ function ordRead(){
  if(!v('ord_sync_mode')&&ORD.some(o=>o.n))markExitPrescriptionManual();
  ordTable();
 }
-(()=>{const d=document.createElement('details');d.id='exitPrescriptionPanel';d.innerHTML='<summary>Ordonnance de sortie</summary><div class="g"><div class="w" id="ordT" style="overflow-x:auto"></div><datalist id="meds"></datalist><input type="hidden" id="ordj"><input type="hidden" id="ord_dur"><input type="hidden" id="ctj"><input type="hidden" id="ord_sync_mode"><input type="hidden" id="rx_prior_order"></div>';
+(()=>{const d=document.createElement('details');d.id='exitPrescriptionPanel';d.innerHTML='<summary>Ordonnance de sortie</summary><div class="g"><div class="w" id="ordT" style="overflow-x:auto"></div><datalist id="meds"></datalist><input type="hidden" id="ordj"><input type="hidden" id="ord_dur"><input type="hidden" id="ord_seul"><input type="hidden" id="bio_rens_ok"><input type="hidden" id="ctj"><input type="hidden" id="ord_sync_mode"><input type="hidden" id="rx_prior_order"></div>';
 form.insertBefore(d,form.lastElementChild);
 d.addEventListener('input',e=>{
  const t=e.target,i=Number(t.dataset.i),c=t.dataset.c;if(t.dataset.i!=null)addRowFrom(t,i);if(t.dataset.i==null||!ORD[i]||(c==='d'||c==='t')&&t.value==='__autre')return;
@@ -9210,9 +9279,10 @@ async function writeDocumentWord(archived){
  try{loadDocumentEngine('cardio-local-word-engine','docx')}catch{alert('Le moteur Word est indisponible. Utilisez Enregistrer en PDF.');return}
 
  const X=window.docx,D=DOCS[paper],a5=D.pg=='a5',isA4Report=['cr','ett','ts','mia','miv','tv','crConclETT'].includes(paper),isCertificate=['chr','arr','ct'].includes(paper),mar=a5?567:850,W=(a5?8392:11906)-2*mar,DX=X.WidthType.DXA,C=X.AlignmentType.CENTER;
- const k=['let','chr','arr','ct','ord'].includes(paper)?onePageScale($('pv'),paper):1;
+ let k=['let','chr','arr','ct','ord','ctlr'].includes(paper)?onePageScale($('pv'),paper):1;
  const u8=s=>Uint8Array.from(atob(s.split(',')[1]),c=>c.charCodeAt(0));
  const no={style:X.BorderStyle.NONE,size:0,color:'FFFFFF'},NB={top:no,bottom:no,left:no,right:no,insideHorizontal:no,insideVertical:no};
+ if(a5&&isA4Report)k=.84;
  const P=(t,o={},r={})=>new X.Paragraph({spacing:{after:Math.round((isCertificate?100:isA4Report?80:60)*k)},...o,children:String(t).split('\n').map((s,i)=>new X.TextRun({text:s,break:i?1:0,...r}))});
  const follows=()=>{const next=documentBlocks[wordIndex+1];return !!next&&!['h','T'].includes(next[0])};let wordIndex=0;
  const crWordParagraph=text=>new X.Paragraph({spacing:{after:80},keepNext:follows(),keepLines:true,children:String(text).split('\n').flatMap((line,i)=>crLabelSegments(line).map((part,j)=>new X.TextRun({text:part.text,bold:part.bold,break:i&&j===0?1:0})))});
@@ -9231,7 +9301,9 @@ async function writeDocumentWord(archived){
  documentBlocks.forEach(([t,q,g,layout],index)=>{
   wordIndex=index;
   const lie={keepNext:follows(),keepLines:true};
-  if(t=='T')ch.push(P(q,{alignment:C,spacing:{before:Math.round(120*k+(window.centrage294?.($('pv'))||0)*15*.85),after:Math.round(160*k)},keepNext:true},{bold:true,size:Math.round((layout?.size||15)*2*k)}));
+  if(t=='T')ch.push(P(q,{alignment:C,spacing:{before:Math.round(120*k+(['ord','rdv'].includes($('pv').dataset.d)?0:window.centrage294?.($('pv'))||0)*15*.85),after:Math.round(160*k+(['ord','rdv'].includes($('pv').dataset.d)?window.centrage294?.($('pv'))||0:0)*15*.85)},keepNext:true},{bold:true,size:Math.round((layout?.size||15)*2*k)}));
+  if(t=='T'&&titreAr336(paper,q)){ch.pop();ch.push(P(q,{alignment:C,spacing:{before:Math.round(120*k+(['ord','rdv'].includes($('pv').dataset.d)?0:window.centrage294?.($('pv'))||0)*15*.85),after:0},keepNext:true},{bold:true,size:Math.round((layout?.size||15)*2*k)}),
+   P(titreAr336(paper,q),{alignment:C,bidirectional:true,keepNext:true,spacing:{after:Math.round(160*k+(['ord','rdv'].includes($('pv').dataset.d)?window.centrage294?.($('pv'))||0:0)*15*.85)}},{bold:true,rightToLeft:true,size:Math.round((layout?.size||15)*2*k)}))}
   else if(t=='h')ch.push(P(q,{spacing:{before:200,after:60},keepNext:true},{bold:true,size:isCertificate?25:isA4Report?24:24}));
   else if(t==='p'&&(layout?.runs||layout?.flags))ch.push(new X.Paragraph({spacing:{after:Math.round(80*k)},keepNext:follows(),keepLines:true,children:resultSegments(q,layout,paper==='cr'||paper==='crConclETT').flatMap(part=>part.text.split('\n').map((text,i)=>new X.TextRun({text,break:i?1:0,bold:part.bold,underline:part.flag?{type:X.UnderlineType.SINGLE}:undefined})))}));
   else if(t=='p'&&(layout?.size||layout?.center))ch.push(P(q,{...lie,...(layout.center?{alignment:C}:layout.right?{alignment:X.AlignmentType.RIGHT}:{}),...(layout.gap?{spacing:{before:layout.gap*15,after:40}}:{})},{bold:!!layout.bold,size:layout.size?Math.round(layout.size*2*k):undefined}));
@@ -9269,7 +9341,7 @@ ch.push(P(''))
  try{const blob=await X.Packer.toBlob(doc);await saveFile(fn,blob)}
  catch(e){if(!e||e.code!='declined')alert('Enregistrement Word impossible'+(e&&e.code?' ('+e.code+')':'')+'. Utilisez Enregistrer en PDF.')}
 }
-Object.entries(DOCS).forEach(([key,doc])=>{doc.pg=['cr','am','ts','mia','miv','tv'].includes(key)?'a4':'a5'});
+Object.entries(DOCS).forEach(([key,doc])=>{doc.pg='a5'});
 /* V28 : conclusion ETT (cinétique segmentaire + valvulopathies rédigées), libellé propre à l'impression */
 {const l=$('concl').closest('div').querySelector('label');if(l)l.textContent+=' (proposition automatique modifiable)'}
 
@@ -10371,6 +10443,8 @@ function rxTopPattern(name,strength){
  const med=meds.get(medicationKey(name));if(!med)return null;
  return [...med.patterns.values()].filter(p=>!strength||medicationKey(forme298(p.strength))===medicationKey(forme298(strength))).sort((a,b)=>b.count-a.count)[0]||null;
 }
+window.auto332=name=>{const known=mf(name),top=rxTopPattern(name);if(!known&&!top||!routineRxEligible())return null;
+ const d=forme298((top&&top.strength)||(known&&known.d)||''),freq=mots298(medicationFrequencyModel((top&&top.freq)||(known&&known.p)||''));return d||freq?{d,freq,voie:top&&top.route}:null};
 function rxAutofill(i,focus){
  const data=ORD[i],nameCell=rxCell(i,'n');if(!data||!nameCell||!medicationKey(data.n))return false;
  if(data.d||data.freq||data.p)return false;
@@ -11731,7 +11805,7 @@ form.addEventListener('input',up);form.addEventListener('change',up);def();up();
 
   DOCS.ett={
     n:'ETT',
-    pg:'a4',
+    pg:'a5',
     f:function(){
       const source=cr({fullEcho:true});
       const filtered=[];
@@ -11841,7 +11915,7 @@ form.addEventListener('input',up);form.addEventListener('change',up);def();up();
 
   DOCS[documentKey]={
     n:'CR + ETT + TSA',
-    pg:'a4',
+    pg:'a5',
     f:function(){
       const previous=window.__cv368ConclusionOnly;
       window.__cv368ConclusionOnly=true;
@@ -12384,7 +12458,7 @@ window.qtcECG253=fc=>{
 window.anomalieRep256=()=>cochesECG253('ek_st').length>0||!!v('ek_tf')||cochesECG253('ek_tx').length>0||!!v('ek_u')||cochesECG253('ek_asp').length>0;
 function repolarisation256(liste){
  const st=cochesECG253('ek_st'),p=[],masc=x=>x==='Ventricule droit'?'du ventricule droit':x.toLowerCase();
- const FEM={Antérieur:'antérieure',Septal:'septale',Inférieur:'inférieure',Latéral:'latérale',Postérieur:'postérieure',Diffus:'diffuse'};
+ const FEM={Antérieur:'antérieure','Antérieur étendu':'antérieure étendue',Septal:'septale',Inférieur:'inférieure',Latéral:'latérale',Postérieur:'postérieure',Diffus:'diffuse'};
  const terr=(k,f)=>{const a=cochesECG253(k).map(x=>f?FEM[x]||masc(x):masc(x));return a.length?' '+liste(a):''};
  if(st.includes('Sus-ST')){
   const mm=numericEntry(v('ek_smm')),mir=v('ek_mir');
@@ -15525,7 +15599,7 @@ function resumeRemis260(){
 }
 function build(){
  const P=readPlan(),base=baseDate();
- S={d:P?.d||($('ctrl')&&$('ctrl').value)||(P?'':addI(base,'m',1)),approx:P?.m==='libre',dl:P?.dl||'',mo:Array.isArray(P?.mo)?P.mo.slice():[],tous:false};
+ S={d:P?.d||($('ctrl')&&$('ctrl').value)||'',approx:P?.m==='libre',dl:P?.dl||'',mo:Array.isArray(P?.mo)?P.mo.slice():[],tous:false};
  dlg.innerHTML=
   '<div class="ctl-h"><h2 id="ctl-title">Rendez-vous</h2><p>Consultation du '+esc(frD(base))+(($('nom')&&$('nom').value)?' · '+esc($('nom').value):'')+'</p></div>'+
   '<div class="ctl-b">'+
@@ -15556,8 +15630,9 @@ function paint(){
  dlg.querySelectorAll('.date273 .ctl-chip').forEach(c=>c.classList.toggle('on',E303&&E303.d===cd?E303.k===c.dataset.u+c.dataset.n:addI(base,c.dataset.u,Number(c.dataset.n))===cd));
  S.approx=$('ctl-approx').checked;
  const due=dueFor(),ok=S.approx?!!due.l:!!cd;
- $('ctl-sum').textContent=ok?'':S.approx&&cd?'La date doit suivre la consultation.':'Choisissez la date.';
- $('ctl-save').disabled=$('ctl-feuille').disabled=$('ctl-lot').disabled=!ok;
+ const sans=!ok&&!cd&&!S.approx&&!S.mo.length&&!readPlan()&&!$('ctrl')?.value;S.sans336=sans;
+ $('ctl-sum').textContent=ok?'':sans?'Sans date : aucun rendez-vous donné.':S.approx&&cd?'La date doit suivre la consultation.':'Choisissez la date.';
+ $('ctl-feuille').disabled=$('ctl-lot').disabled=!ok;$('ctl-save').disabled=!ok&&!sans;
  peindre303(S,due,S.approx,dlg);
 }
 dlg.addEventListener('click',e=>{
@@ -15566,7 +15641,7 @@ dlg.addEventListener('click',e=>{
  if(c?.dataset.mot){const m=c.dataset.mot,i=S.mo.indexOf(m);if(i<0)S.mo.push(m);else S.mo.splice(i,1);paint();return}
  if(c){chip303(S,c.dataset.u,Number(c.dataset.n),baseDate());paint();return}
  if(e.target.closest('#ctl-clear')){clearPlan();return}
- if(e.target.closest('#ctl-save')){commit();return}
+ if(e.target.closest('#ctl-save')){addMotif($('ctl-motif-libre'));if(S.sans336)dlg.close();else if(!$('ctl-save').disabled)commit();return}
  if(e.target.closest('#ctl-feuille')){commit();montrer260();return}
  if(e.target.closest('#ctl-lot')){commit();$('v127-batch').click();return}
  if(e.target===dlg)dlg.close();
@@ -15621,20 +15696,17 @@ function montrer260(){
 const JOURS303=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
 /* tolérance autour du délai demandé pour reprendre le dernier RDV donné */
 const TOL303={w1:4,w2:4,m1:10,m3:45,m6:45,y1:60},LONG303=['m3','m6','y1'];
-const lire303=()=>{try{const x=JSON.parse(localStorage.getItem(RDV303)||'{}');return {k:x.k||'',d:x.d||{}}}catch{return {k:'',d:{}}}};
 const ecart303=(a,b)=>Math.round((new Date(a+'T12:00:00')-new Date(b+'T12:00:00'))/864e5);
 let E303=null;
 function chip303(S,u,n,base){
- const k=u+n,brut=addI(base,u,n);let d=brut,repris=false;
+ const k=u+n,brut=addI(base,u,n);let d=brut;
  if(TOL303[k]!==undefined){
-  const dernier=lire303().d[k];
-  repris=!!dernier&&dernier>base&&!enRecup307(dernier)&&!window.plein325?.(dernier)&&Math.abs(ecart303(dernier,brut))<=TOL303[k];
-  d=repris?dernier:eviter307(brut,base);
+  d=eviter307(brut,base);
   $('ctl-approx').checked=LONG303.includes(k);
  }
  $('ctl-date').value=d;
  S.d=d;S.dl=DELAIS.find(x=>x.u===u&&x.n===n)?.l||'';
- E303={k,d,repris};
+ E303={k,d};
 }
 function monter303(S,P,base,dlg,repeindre){
  E303=null;S.cs={...(P?.cs||{})};
@@ -15663,20 +15735,16 @@ function monter303(S,P,base,dlg,repeindre){
   else if(b.dataset.sport||b.dataset.endo){const id=b.dataset.sport?'par_sport':'par_endo',x=b.dataset.sport||'Oui',e2=$(id);e2.value=e2.value===x?'':x;e2.dispatchEvent(new Event('change',{bubbles:true}))}
   else{const k=b.dataset.c,on={...auto303(),par:true,...S.cs}[k];S.cs[k]=!on}
   repeindre()};
- if(!P&&!v('ctrl')){
-  const k=lire303().k,x=DELAIS.find(y=>y.u+y.n===k)||DELAIS.find(y=>y.u+y.n==='m1');
-  chip303(S,x.u,x.n,base);
- }
 }
 function peindre303(S,due,approx,dlg){
  const info=$('info303');if(!info)return;
  const d=$('ctl-date').value;if(E303&&E303.d!==d)E303=null;
  const n325=d?window.compte325?.(d)||0:0;
- info.textContent=d&&enRecup307(d)?'⚠ Cette date tombe pendant votre récupération.':n325>=10?'⚠ Déjà '+n325+' RDV ce jour-là.':(n325?n325+' RDV déjà donné'+(n325>1?'s':'')+' ce jour-là. ':'')+(E303?(E303.repris?'Dernier RDV donné pour ce délai, repris.':TOL303[E303.k]!==undefined?'Calé sur le jour de consultation, hors récupération et jours complets.':''):'');
+ info.textContent=d&&enRecup307(d)?'⚠ Cette date tombe pendant votre récupération.':n325>=10?'⚠ Déjà '+n325+' RDV ce jour-là.':(n325?n325+' RDV déjà donné'+(n325>1?'s':'')+' ce jour-là. ':'')+(E303?(TOL303[E303.k]!==undefined?'Calé sur le jour de consultation, hors récupération et jours complets.':''):'');
  window.brouillon303={m:approx?'libre':'fixe',d:approx?due.d:d,dl:due.l,cs:S.cs};
  const auto=auto303(),cs={...auto,par:true,...S.cs},L=Object.keys(C303).filter(k=>S.tous303||auto[k]||k in S.cs),
   q=(on,a,t)=>'<button type="button" class="q303'+(on?' on':'')+'" aria-pressed="'+!!on+'" '+a+'>'+t+'</button>';
- let h='<h3>Conseils sur la feuille</h3><div class="ctl-chips">'+L.map(k=>q(cs[k],'data-c="'+k+'"',C303[k][0])).join('')+(S.tous303?'':q(false,'data-plus="1"','+ Autres'))+'</div>';
+ let h='<h3>Conseils sur la feuille</h3><div class="ctl-chips">'+L.map(k=>q(cs[k],'data-c="'+k+'"',C303[k][0])).join('')+(S.tous303?'':q(false,'data-plus="1"','+ Autres'))+'</div><h3>À faire par l’infirmier (sur la feuille)</h3><div class="ctl-chips">'+Object.entries(INF332).map(([k,x])=>q(cs[k],'data-c="'+k+'"',x[0])).join('')+'</div>';
  if(PED()){
   h+='<h3>Parents</h3><div class="ctl-chips">'+q(cs.par,'data-c="par"','Conseils aux parents');
   if(cs.par){if((window.ped285?.normes()?.m??60)>=24)h+=['Sans restriction','Effort léger seulement','Pas de sport jusqu’au prochain rendez-vous'].map(x=>q(v('par_sport')===x,'data-sport="'+x+'"',x)).join('');h+=q(v('par_endo')==='Oui','data-endo="1"','Risque d’endocardite')}
@@ -15687,11 +15755,6 @@ function peindre303(S,due,approx,dlg){
 }
 function valider303(P,base,S){
  if(Object.keys(S.cs||{}).length)P.cs=S.cs;
- const d=P.d;if(!d||d<=todayIso303())return;
- let k=E303&&E303.d===d?E303.k:'';
- if(!k){let best=1e9;for(const x of DELAIS){const c=x.u+x.n,e=Math.abs(ecart303(d,addI(base,x.u,x.n)));if(e<best&&e<=(TOL303[c]??0)){best=e;k=c}}}
- if(!k)return;
- const m=lire303();m.k=k;m.d[k]=d;try{localStorage.setItem(RDV303,JSON.stringify(m))}catch{}
 }
 const todayIso303=()=>isoOf(new Date());
 dlg.addEventListener('close',()=>{window.brouillon303=null;try{up()}catch(e){}});
@@ -16698,27 +16761,9 @@ function initRx(visit){
  };
  ST.rxBase=base.value;
  function render(){
-  host.replaceChildren();
-  ST.rx.forEach((row,i)=>{
-   const group=document.createElement('div');group.className='hta-rx-row';
-   for(const [key,label] of [['n','Médicament'],['d','Dosage / forme'],['freq','Posologie / horaires'],['t','Durée / quantité']]){
-    const wrapper=document.createElement('label'),input=document.createElement('input');
-    wrapper.textContent=label;input.value=row[key]||(key==='freq'?row.p:'')||'';
-    input.dataset.rxKey=key;input.placeholder=label;if(key==='n'||key==='freq')input.autocomplete='off';
-    if(key==='d'){
-     const list=document.createElement('datalist');list.id='hta-strength-'+i;
-     input.setAttribute('list',list.id);wrapper.append(list);
-     const sync=()=>list.replaceChildren(...[...new Set([...(window.cardioUsedStrengths?.(row.n)||[]),...window.htaStrengths(row.n),...(window.cardioRxGuard?.strengths(row.n)||[])])].map(value=>new Option(value)));
-     sync();group.querySelector('input').addEventListener('input',sync);
-    }
-    input.oninput=()=>{row[key]=input.value.trim();if(key==='freq')row.p=row.freq;ST.rxChanged=true;};
-    wrapper.append(input);group.append(wrapper);
-   }
-   const remove=document.createElement('button');remove.type='button';remove.className='s';remove.textContent='Retirer cette ligne';
-   remove.onclick=()=>{ST.rx.splice(i,1);ST.rxChanged=true;render();paint()};group.append(remove);host.append(group);
-  });
+  rendreRx332(host,ST.rx,()=>{ST.rxChanged=true},i=>{ST.rx.splice(i,1);ST.rxChanged=true;render();paint()});
  }
- $('hta-add').onclick=()=>{ST.rx.push({});render();host.lastChild.querySelector('input').focus()};
+ $('hta-add').onclick=()=>{ST.rx.push({t:duree298()});render();host.lastChild.querySelector('input').focus()};
  render();
 }
 function rxValues(rows){
@@ -17043,7 +17088,7 @@ function syncLatestPlan(all){
  replacePlan(null);
 }
 async function commit(){
- const originalMode=val('ord_sync_mode'),oldPlan=PL.value,oldDate=val('ctrl'),oldCat=$('cat').value,oldSelected=selectedControlId;
+ const seul332=val('ord_seul'),originalMode=val('ord_sync_mode'),oldPlan=PL.value,oldDate=val('ctrl'),oldCat=$('cat').value,oldSelected=selectedControlId;
  let appliedRx=false;
  const {v,appliedRx:applique}=saisie307(true,originalMode);appliedRx=applique;
  const previousVisits=visits();
@@ -17057,7 +17102,7 @@ async function commit(){
   try{
    if(!await save())throw Error('Sauvegarde indisponible.');
   }catch(e){
-   writeVisits(previousVisits);rendreBio?.();
+   writeVisits(previousVisits);rendreBio?.();$('ord_seul').value=seul332;
    selectedControlId=oldSelected;
    PL.value=oldPlan;fire(PL);setField('ctrl',oldDate);setField('cat',oldCat);
    if(appliedRx){window.applyHtaPrescription(JSON.parse(ST.rxOriginal));$('ord_sync_mode').value=originalMode;}
@@ -17087,6 +17132,7 @@ function saisie307(appliquer,originalMode){
    if(appliquer&&JSON.stringify(JSON.parse(val('ordj')||'[]'))!==ST.rxOriginal)throw Error('L’ordonnance a changé. Rouvrez le contrôle pour reprendre la version actuelle.');
    appliedRx=true;if(appliquer)window.applyHtaPrescription(v.rx);
   }
+  if(appliquer&&!later)ordSeul332(v);
  }else{
  const put=(k,id)=>{const x=($(id).value||'').trim();if(x)v[k]=x};
  put('s','cv-s');put('p','cv-p');put('f','cv-f');put('w','cv-w');put('as','cv-as');put('ad','cv-ad');put('o','cv-o');put('dt','cv-dt');
@@ -17284,7 +17330,7 @@ function nextText(v){
   return B;
  }
 if(typeof DOCS!=='undefined'&&!DOCS.ctlr){
- DOCS.ctlr={n:'Compte rendu de contrôle',f:sheet307};
+ DOCS.ctlr={n:'Compte rendu de contrôle',pg:'a5',f:sheet307};
  const tabs=$('tabs');
  if(tabs&&!tabs.querySelector('[data-t="ctlr"]')){
   const b=document.createElement('button');
@@ -17417,13 +17463,14 @@ if(liste)liste.addEventListener('click',e=>{
 /* V261 · contrôle : une fiche courte posée sur les champs d'origine (cv-*, data-hta), et les étapes de la prise en charge.
    Un contrôle d'une version antérieure s'ouvre dans l'ancienne fiche ; un contrôle V261 porte cf.simple261. */
 const LABOS261=[['creat','Créatinine','mg/L'],['kali','Kaliémie','mmol/L'],['na','Sodium','mmol/L'],['hba','HbA1c','%'],['ldl','LDL','g/L'],['hgb','Hémoglobine','g/dL'],['bnp','NT-proBNP','pg/mL'],['inr','INR','']];
+window.LABOS261=LABOS261;const toutes332=()=>typeof tous332==='function'?tous332():LABOS261;
 const lire261=(s,vide)=>{try{return JSON.parse(s)||vide}catch{return vide}};
 /* V266 · bilan du contrôle : mêmes interprétations que la fiche Bilan biologique, calculées avec les valeurs du contrôle.
    res261 garde les valeurs (et les cibles hba_target, bio_inr_cible) ; notes266 fige l'interprétation du jour du contrôle. */
 const memeVisite266=d=>!!d&&(d===v('dc')||d===v('bio_date'));
 function notesBilan266(R,o={}){
  const N={},adulte=echoAdult()&&!ongoingPregnancy(),nb=k=>numericEntry(R[k]||'');
- for(const [k] of LABOS261){
+ for(const [k] of toutes332()){
   if(!R[k]||!(nb(k)>=0))continue;
   const item={...(o.items?.[k]||{}),val261:R[k]};let n='';
   if(k==='inr'){
@@ -17449,15 +17496,15 @@ function notesBilan266(R,o={}){
 }
 function lignes261(cf){
  const R=lire261(cf.res261,{}),N=cf.notes266?lire261(cf.notes266,{}):notesBilan266(R),labos=[];
- for(const [k,nom,u] of LABOS261){
+ for(const [k,nom,u] of toutes332()){
   if(!R[k])continue;
-  labos.push(nom+' '+R[k]+(u?' '+u:'')+(N[k]?' ('+N[k]+')':''));
+  labos.push(nom+' '+R[k]+(u&&R[k]!=='normal'?' '+u:'')+(N[k]?' ('+N[k]+')':''));
   if(k==='creat'&&N.dfg)labos.push('DFGe '+N.dfg[0]+' ('+N.dfg[1]+')');
  }
  return [labos.length&&'Bilan biologique : '+labos.join(' ; '),cf.ecg261&&'ECG : '+cf.ecg261,cf.autre261&&'Autre examen : '+cf.autre261].filter(Boolean);
 }
 /* une valeur corrigée dans la fiche Bilan biologique suit dans le contrôle de la même visite */
-const CLES266=new Set([...LABOS261.map(x=>x[0]),'hba_target','bio_inr_cible']);
+const CLES266={has:k=>k==='hba_target'||k==='bio_inr_cible'||toutes332().some(x=>x[0]===k)};
 document.addEventListener('input',e=>{
  const k=e.target.id;
  if(window.cardioArchiveReadOnly||!$('bio-results-dialog')?.open||!CLES266.has(k)&&k!=='lab_selection')return;
@@ -17465,7 +17512,7 @@ document.addEventListener('input',e=>{
  for(const c of all){
   if(!c.cf?.simple261||!memeVisite266(c.d))continue;
   const R=lire261(c.cf.res261,{}),avant=JSON.stringify(R);
-  if(CLES266.has(k)){const x=v(k).trim();if(x&&(LABOS261.some(l=>l[0]===k)||R[k==='hba_target'?'hba':'inr']))R[k]=x;else delete R[k]}
+  if(CLES266.has(k)){const x=v(k).trim();if(x&&(toutes332().some(l=>l[0]===k)||R[k==='hba_target'?'hba':'inr']))R[k]=x;else delete R[k]}
   if(k==='hba'&&R.hba&&v('hba_target'))R.hba_target=v('hba_target');
   if(k==='inr'&&R.inr&&v('bio_inr_cible'))R.bio_inr_cible=v('bio_inr_cible');
   const plein=Object.keys(R).length,notes=plein?JSON.stringify(notesBilan266(R,{items:labSelection(),date:c.d})):'';
@@ -17557,7 +17604,7 @@ function simple261(V,initialMotif){
  const el=(t,c,x,h)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;h?.append(n);return n};
  const face=el('section','ctl261');
  const nouveau=!V;
- for(const k of ['simple261','res261','notes266','ecg261','autre261']){const i=el('input');i.type='hidden';i.dataset.hta=k;i.value=V?.cf?.[k]||'';face.append(i)}
+ for(const k of ['simple261','res261','notes266','ecg261','autre261','ordm332']){const i=el('input');i.type='hidden';i.dataset.hta=k;i.value=V?.cf?.[k]||'';face.append(i)}
  b.prepend(face);H('simple261').value='oui';
  const ligne=(titre,c='')=>{const l=el('div','l261 '+c,null,face);el('h3','',titre,l);return el('div','c261',null,l)};
  const poser=(e,x)=>{e.value=x;paint()};
@@ -17643,13 +17690,16 @@ function simple261(V,initialMotif){
  }
  const reprendre266=()=>{
   if(!nouveau)return;
-  for(const [k] of LABOS261){
-   if(lie()&&!R[k]&&!touche.has(k)&&v(k).trim()){R[k]=v(k).trim();repris.add(k)}
+  for(const [k] of toutes332()){
+   if(lie()&&!R[k]&&!touche.has(k)&&(v(k).trim()||labSelection()[k]?.state==='normal')){R[k]=v(k).trim()||'normal';repris.add(k)}
    else if(!lie()&&repris.has(k)){delete R[k];repris.delete(k)}
-   saisies.get(k).value=R[k]||'';
+   if(saisies.has(k))saisies.get(k).value=R[k]||'';
   }
  };
  reprendre266();$('cv-d').addEventListener('change',()=>{reprendre266();paint()});
+ const plein=el('button','s plein332','Bilan biologique complet',c5);plein.type='button';
+ c5.prepend(plein);
+ plein.onclick=()=>fenetreBilan332(R,k=>{touche.add(k);repris.delete(k)},()=>{const N=garder266();for(const [k,i] of saisies)i.value=R[k]||'';paint();return N});
  const lien=el('small','lien266','',c5);majs.push(()=>{lien.textContent=lie()?'Relié à la fiche Bilan biologique de cette visite.':'';lien.hidden=!lie()});
  /* appelé à l'enregistrement ; renvoie de quoi tout remettre si la sauvegarde échoue */
  ST.versBio266=()=>{
@@ -17659,9 +17709,10 @@ function simple261(V,initialMotif){
   for(const k of touche){
    const x=R[k]||'';
    if(k==='hba_target'||k==='bio_inr_cible'){if(x)mettre(k,x);continue}
-   if(v(k).trim()===x)continue;
+   if(x==='normal'){mettre(k,'');etats[k]={...etats[k],state:'normal'};continue}
+   if(v(k).trim()===x&&(x||etats[k]?.state!=='normal'))continue;
    mettre(k,x);
-   if(!x){if(etats[k]?.state!=='normal')delete etats[k];continue}
+   if(!x){delete etats[k];continue}
    const n=numericEntry(x),b=echoAdult()&&!ongoingPregnancy()&&{na:[135,145],kali:[3.5,5],plt:[150,450]}[k];
    etats[k]={...etats[k],state:etats[k]?.low||etats[k]?.high||b&&(n<b[0]||n>b[1])?'abnormal':'measured'};
   }
@@ -17679,6 +17730,9 @@ function simple261(V,initialMotif){
  const encours=el('p','encours261','',c6);
  majs.push(()=>{const l=ST.maintained.filter(r=>r.n).map(r=>[r.n,r.d].filter(Boolean).join(' '));encours.textContent=l.length?l.join(' · '):'Aucun traitement dans le dossier.';encours.hidden=!!dec.value&&dec.value!=='Traitement maintenu'});
  c6.append($('hta-rx-panel'));
+ {const m=el('div','c261 ordm332',null,c6);el('span','mu261','Ordonnance à imprimer',m);
+  choix(m,[['','Complète'],['nouveau','Ajouts et changements seulement']],x=>H('ordm332').value===x,x=>{H('ordm332').value=x});
+  majs.push(()=>{m.hidden=!dec.value||dec.value==='Traitement maintenu'})}
 
  const c7=ligne('Conclusion'),cs=H('clinicalSummary');cs.rows=2;cs.placeholder='Conclusion et décision, en une phrase';cs.setAttribute('aria-label','Conclusion et décision');c7.append(cs);
 
@@ -19434,7 +19488,7 @@ window.up=function(){const result=prior.apply(this,arguments);synchronize();retu
  const certKeys=['ct_avis','ct_sp','ct_obj','ct_port','ct_niv','ct_mode','ct_dur','ct_deb','ct_fin','ct_amen','ct_exam','ct_note'];
  const headings={bio:'Prescription',let:'Rédaction',ct:'Renseignements du certificat',chr:'Affection chronique',arr:'Période de l’arrêt',am:'Paramètres de mesure'};
  const fields={bio:['bio','bioa','bio_rens','bio_rens_man','bio_quand','bio_rem'],let:['dest','lmot'],chr:['pathch'],arr:['arrj','arrd','arr_sortie'],ct:certKeys,
-  am:['am_l','am_n','am_j','am_dt','am_b','am_bs','am_fc','am_p','am_d','am_c']};
+  am:['am_l','am_n','am_j','am_deb','am_dt','am_b','am_bs','am_fc','am_p','am_d','am_c']};
  const labels={medn:'Médecin signataire',dest:'Destinataire ou service',lmot:'Motif de l’orientation',arrj:'Durée de l’arrêt (jours)',
   ct_deb:'Date de début ou de reprise',ct_fin:'Date de fin',ct_dur:'Durée ou validité',ct_sp:'Décision',ct_niv:'Niveau de pratique',
   ct_exam:'Examens pris en compte',ct_amen:'Aménagements ou restrictions',ct_port:'Portée du certificat',ct_note:'Précisions',ct_mode:'Mode de transport',ct_avis:'Avis médical',arr_sortie:'Sorties'};
@@ -19639,6 +19693,7 @@ window.up=function(){const result=prior.apply(this,arguments);synchronize();retu
   subtype.value=next;return true;
  }
  function hasContent(doc){
+  if(doc==='bio')return bilanDemande336();
   if(doc==='let')return !!(v('letter_type')||v('dest').trim()||v('lmot').trim()||(manual.value&&editor.value.trim())||checks.querySelector(':checked'));
   if(doc==='am')return !!(v('am_n')||v('am_dt')&&v('am_dt')!==v('dc'))||['am_l','am_j','am_b','am_bs','am_fc','am_p','am_d','am_c'].some((k,i)=>v(k)&&v(k)!==['Arabe','7','Un seul bras','Indiqué par le médecin','Avec FC','Sans poids','Sans diurèse','Avec consignes'][i]);
   return Object.keys(values(doc==='ct'?certificateFields[CTYPES.indexOf(certName())]:fields[doc])).length>0;
@@ -44438,6 +44493,7 @@ function withPaper(key,fn){
 function documentsDuJour273(){
  const L=[],R=documentReceipts(),H=(()=>{try{return JSON.parse(v('document_delivery_history')||'[]')}catch{return []}})();
  L.push({k:'cr',n:'Compte rendu',doc:'cr'});
+ {const c=window.cardioControls?.visits().at(-1);if(c&&(c.d===v('dc')||c.d===jour273(new Date())))L.push({k:'ctlr',n:'Compte rendu de contrôle',doc:'ctlr'})}
  if(ORD.some(o=>o.n))L.push({k:'ord',n:'Ordonnance',doc:'ord'});
  const cleLettre=v('document_letter_id')?'let:'+v('document_letter_id'):'let',cleCert='ct:'+(v('ct_t')||CTYPES[0]);
  const ordre=k=>['bio','let','arr','chr','ct','am'].indexOf(k.split(':')[0]);
@@ -44481,6 +44537,7 @@ function batchReview(envoyes){
   const type=d.k.split(':')[0],box=choice(node(options,'div'),d.n,choix[type]!==false);
   checks.set(d,box);box.onchange=()=>{choix[type]=box.checked;try{localStorage.setItem(CLE,JSON.stringify(choix))}catch{}readiness()};
  }
+ bandeauPreop332(area,()=>{validerPreop332();stamp=identity()});
  const dater=docs.some(d=>d.k==='ord')?choice(reglages,'Ordonnance avec la date',$('dv').checked):null;
  if(dater)dater.onchange=()=>{$('dv').checked=dater.checked;$('dv').dispatchEvent(new Event('change',{bubbles:true}))};
  const envois=new Map();
@@ -45824,16 +45881,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   const labels=new Map(S.flatMap(section=>section.f).map(([key,label,,unit])=>[key,[label,typeof unit==='string'?unit:''].filter(Boolean).join(' · ')]));
   const keys=parts.map(part=>Array.from(new Set([...part.querySelectorAll('input,textarea,select')].map(el=>el.dataset.g||el.id).filter(key=>key!=='dx_json'&&key!=='decision_json'&&!['tv_d','tv_g','tv_manual'].includes(key)&&labels.has(key)))));
   let pages=[],position=0,sectionIndex=0,moved=[];
+  const large330=matchMedia('(min-width:1600px)');
+  if(key==='clinique')large330.addEventListener('change',()=>{if(modal.open)updateClinical()});
   function updateClinical(){
-   const page=pages[position],live=page.live;
+   const page=pages[position],live=page.live,une=key==='clinique'&&!!live&&large330.matches;
+   modal.classList.toggle('une330',une);
    get('[data-prev]').disabled=position===0;get('[data-next]').disabled=position===pages.length-1;
    get('[data-back]').hidden=!!live;main.hidden=!live;archive.hidden=!!live;archive.replaceChildren();
    get('[data-date]').textContent=(live?'En cours':'Archive')+(page.date?' · '+fr(page.date):'');
    parts[sectionIndex].hidden=false;
    [...get('[data-sections]').children].forEach((button,i)=>{
-    button.setAttribute('aria-pressed',String(i===sectionIndex));parts[i].hidden=i!==sectionIndex;
+    button.setAttribute('aria-pressed',String(i===sectionIndex));parts[i].hidden=!une&&i!==sectionIndex;
    });
-   if(key==='clinique')get('[data-finish]').textContent=sectionIndex===0&&live?'Signes physiques →':'Terminer';
+   if(key==='clinique')get('[data-finish]').textContent=sectionIndex===0&&live&&!une?'Signes physiques →':'Terminer';
    if(archiveBlocks){
     get('[data-finish]').textContent=live?'Valider':'Fermer';
     if(!live){
@@ -45862,7 +45922,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   if(key==='clinique'){
    get('nav').append(get('[data-sections]'));
    const c=get('[data-sections]').children[0];c.textContent='Constantes';c.title='Constantes et signes fonctionnels';
-   get('[data-finish]').onclick=()=>{if(sectionIndex===0&&pages[position]?.live){sectionIndex=1;updateClinical();for(let n=main;n&&n!==document.body;n=n.parentElement)n.scrollTop=0;get('[data-sections]').children[1].focus({preventScroll:true})}else modal.close()};
+   get('[data-finish]').onclick=()=>{if(sectionIndex===0&&pages[position]?.live&&!modal.classList.contains('une330')){sectionIndex=1;updateClinical();for(let n=main;n&&n!==document.body;n=n.parentElement)n.scrollTop=0;get('[data-sections]').children[1].focus({preventScroll:true})}else modal.close()};
   }else get('[data-finish]').onclick=()=>modal.close();
   modal.addEventListener('close',()=>{
    moved.forEach(({part,marker,open,hidden})=>{marker.replaceWith(part);part.open=open;part.hidden=hidden});
@@ -46253,6 +46313,119 @@ document.addEventListener('DOMContentLoaded',()=>{
 },{once:true});
 </script>
 
+<script id="stats337-code">
+/* V337 · onglet Statistiques : lecture seule des dossiers enregistrés, rien n'est modifié.
+   Une consultation = un patient vu un jour donné (visite ou contrôle) ; deux fiches le même jour comptent une fois. */
+(()=>{
+'use strict';
+const by=k=>document.getElementById(k),json=(t,d)=>{try{return JSON.parse(t)??d}catch{return d}},iso=d=>/^\d{4}-\d\d-\d\d$/.test(d||'');
+const h=(t,c,x,p)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p?.append(e);return e};
+const bt=(x,on,f,p)=>{const b=h('button','p325',x,p);b.type='button';b.setAttribute('aria-pressed',on);b.onclick=f;return b};
+const plus=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+const JOURS=['dim','lun','mar','mer','jeu','ven','sam'],MOIS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+/* la semaine commence le dimanche */
+const sem=d=>new Date(d+'T12:00:00Z').getUTCDay(),semaine=d=>plus(d,-sem(d)),fr=d=>d.slice(8)+'/'+d.slice(5,7)+'/'+d.slice(0,4);
+const FDR=[['HTA','Hypertension artérielle'],['Diabète','Diabète'],['Dyslipidémie','Dyslipidémie'],['Maladie rénale chronique','Maladie rénale chronique']];
+const rempli=(s,re)=>Object.keys(s).some(k=>re.test(k)&&typeof s[k]==='string'&&s[k].trim());
+const EXAMENS=[['ECG',s=>!!s.ecg?.trim()],['ETT',s=>!!s.concl?.trim()||rempli(s,/^(fevg|dtdvg|tapse)$/)],['Doppler artériel TSA',s=>!!s.ts_concl?.trim()],['Doppler veineux TSA',s=>!!s.tv_concl?.trim()],['Doppler artériel des MI',s=>!!s.mia_concl?.trim()],['Doppler veineux des MI',s=>!!s.miv_concl?.trim()],['Bilan biologique (résultats)',s=>rempli(s,/^(gly|creat|kali|ldl|hba|hgb|tsh)$/)]];
+let memo=null;
+function lire(){
+ const PL=window.PL||[];if(memo?.pl===PL)return memo;
+ const cles=window.cardioVisitHistory.patientGroups(PL),V=new Map(),P=new Map();
+ for(const row of PL){
+  const s=json(row.d,{}),k=String(cles.get(row)||row.id),date=iso(row.dc)?row.dc:iso(s.dc)?s.dc:'';
+  if(!P.has(k))P.set(k,{k,nom:'',id:'',vu:'',ddn:'',sexe:'',premier:'9999'});
+  const p=P.get(k);p.ddn||=s.ddn||'';p.sexe||=s.sexe||'';
+  const dx=new Set(),doute=new Set();
+  let L=[];try{L=lireDx265(s.dx_json).dx}catch{}
+  for(const d of L)if(d?.n)(d.s?doute:dx).add(d.n);
+  const f=Array.isArray(s['#']?.fdr)?s['#'].fdr:[];for(const [a,n] of FDR)if(f.includes(a))dx.add(n);
+  const met=(d,controle,propre)=>{
+   if(!iso(d))return;const c=k+'|'+d;let v=V.get(c);
+   if(!v)V.set(c,v={p,d,controle:true,dx:new Set(),doute:new Set(),motifs:new Set(),ex:new Set()});
+   if(!controle)v.controle=false;
+   dx.forEach(x=>v.dx.add(x));doute.forEach(x=>v.doute.add(x));
+   if(propre){for(const [n,t] of EXAMENS)if(t(s))v.ex.add(n);String(s.mcp||row.mcp||'').split(/\s*[;\n]\s*/).filter(Boolean).forEach(m=>v.motifs.add(m[0].toUpperCase()+m.slice(1)))}
+   if(d<p.premier)p.premier=d;if(d>=p.vu){p.vu=d;p.id=String(row.id);p.nom=row.nom||s.nom||'Sans nom'}
+  };
+  met(date,s.ctype==='Contrôle',true);
+  const C=json(s.ctl_visits,[]);if(Array.isArray(C))for(const x of C)met(x?.d,true,false);
+ }
+ return memo={pl:PL,V:[...V.values()].sort((a,b)=>a.d.localeCompare(b.d))};
+}
+const PERIODES=[['jour','Aujourd’hui'],['semaine','Cette semaine'],['mois','Ce mois'],['annee','Cette année'],['tout','Tout'],['libre','Du … au …']];
+let per='mois',pas='',du='',au='',ouvert='',vue=null;
+function bornes(V){
+ const j=localISODate();
+ if(per==='jour')return [j,j];if(per==='semaine')return [semaine(j),plus(semaine(j),6)];
+ if(per==='mois')return [j.slice(0,8)+'01',plus(plus(j.slice(0,8)+'01',31).slice(0,8)+'01',-1)];
+ if(per==='annee')return [j.slice(0,4)+'-01-01',j.slice(0,4)+'-12-31'];
+ if(per==='libre')return [iso(du)?du:V[0]?.d||j,iso(au)?au:j];
+ return [V[0]?.d||j,V.at(-1)?.d>j?V.at(-1).d:j];
+}
+const age=(ddn,d)=>{if(!iso(ddn))return -1;const a=+d.slice(0,4)-+ddn.slice(0,4)-(d.slice(5)<ddn.slice(5)?1:0);return a<0||a>120?-1:a};
+function carte(titre,note,p){const c=h('section','c337',null,p),t=h('h3',null,titre,c);if(note)h('small',null,note,t);return c}
+/* barres horizontales : libellé, barre, nombre et pourcentage */
+function barres(L,total,p,clic){
+ if(!L.length){h('p','vide337','Aucune donnée sur cette période.',p);return}
+ const max=Math.max(...L.map(x=>x[1]));
+ for(const [n,k] of L){
+  const l=h(clic?'button':'div','b337',null,p);h('span','n337',n,l);const f=h('span','f337',null,l);h('i',null,null,f).style.width=k/max*100+'%';
+  h('b',null,String(k),l);h('span','pc337',total?Math.round(k/total*100)+' %':'',l);
+  if(clic){l.type='button';l.title='Voir les patients : '+n;l.setAttribute('aria-expanded',ouvert===n);l.onclick=()=>{ouvert=ouvert===n?'':n;peindre()}}
+ }
+}
+function temps(V,a,b,p){
+ const n=Math.round((new Date(b)-new Date(a))/864e5)+1,auto=n<=31?'jour':n<=190?'semaine':'mois',g=pas||auto,cle=d=>g==='jour'?d:g==='semaine'?semaine(d):d.slice(0,7);
+ const c=carte('Consultations par '+g,'',p),s=h('span','pas337',null,c.firstChild);
+ for(const [k,t] of [['jour','Jour'],['semaine','Semaine'],['mois','Mois']])bt(t,g===k,()=>{pas=k;peindre()},s);
+ const N=new Map(),C=new Map();for(const v of V){const k=cle(v.d);N.set(k,(N.get(k)||0)+1);if(v.controle)C.set(k,(C.get(k)||0)+1)}
+ let K=[];
+ if(g==='jour')K=[...N.keys()]; /* seulement les jours où il y a eu consultation */
+ else if(N.size){const f=[...N.keys()].at(-1);let k=[...N.keys()][0];while(k<=f){K.push(k);k=g==='semaine'?plus(k,7):plus(k+'-01',32).slice(0,7)}}
+ const LIM=31,cache=K.length-LIM;if(cache>0)K=K.slice(-LIM);
+ if(!K.length){h('p','vide337','Aucune consultation sur cette période.',c);return}
+ const max=Math.max(...K.map(k=>N.get(k)||0)),z=h('div','t337',null,c);
+ for(const k of K){
+  const x=N.get(k)||0,o=C.get(k)||0,col=h('div','col337',null,z);h('b',null,x?String(x):'',col);h('i',null,null,col).style.height=x/max*110+'px';
+  h('span',null,g==='mois'?MOIS[+k.slice(5)-1]+(k.endsWith('-01')||k===K[0]?' '+k.slice(2,4):''):k.slice(8)+'/'+k.slice(5,7),col);
+  col.title=(g==='jour'?JOURS[sem(k)]+' '+fr(k):g==='semaine'?'Semaine du '+fr(k):MOIS[+k.slice(5)-1]+' '+k.slice(0,4))+' : '+x+' consultation'+(x>1?'s':'')+', dont '+o+' contrôle'+(o>1?'s':'');
+ }
+ if(cache>0)h('p','vide337','Les '+LIM+' dernières périodes sont affichées.',c);
+}
+const compter=(L,f)=>{const M=new Map();for(const x of L)for(const k of f(x))M.set(k,(M.get(k)||0)+1);return [...M].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'fr'))};
+function peindre(){
+ if(!vue||vue.hidden)return;
+ const {V:T}=lire(),[a,b]=bornes(T),V=T.filter(v=>v.d>=a&&v.d<=b);
+ vue.replaceChildren();
+ const barre=h('div','barre337',null,vue);barre.setAttribute('role','group');barre.setAttribute('aria-label','Période');
+ for(const [k,t] of PERIODES)bt(t,per===k,()=>{per=k;pas='';ouvert='';peindre()},barre);
+ if(per==='libre')for(const [t,x,f] of [['Du',a,e=>du=e],['Au',b,e=>au=e]]){const l=h('label',null,t+' ',barre),i=h('input',null,null,l);i.type='date';i.value=x;i.onchange=()=>{f(i.value);peindre()}}
+ else h('span','dates337',a===b?fr(a):'du '+fr(a)+' au '+fr(b),barre);
+ /* patients de la période, avec leurs diagnostics réunis */
+ const P=new Map();for(const v of V){let x=P.get(v.p.k);if(!x)P.set(v.p.k,x={p:v.p,dx:new Set(),doute:new Set(),d:v.d});x.d=v.d;v.dx.forEach(n=>x.dx.add(n));v.doute.forEach(n=>x.doute.add(n))}
+ const pts=[...P.values()],jours=new Set(V.map(v=>v.d)).size,ctl=V.filter(v=>v.controle).length,neufs=pts.filter(x=>x.p.premier>=a).length;
+ const tete=h('div','tete337',null,vue);
+ for(const [n,t] of [[V.length,'consultation'+(V.length>1?'s':'')],[pts.length,'patient'+(pts.length>1?'s':'')],[neufs,neufs>1?'nouveaux patients':'nouveau patient'],[ctl,'contrôle'+(ctl>1?'s':'')],[jours?(V.length/jours).toFixed(1).replace('.',',').replace(',0',''):'0','par jour de consultation ('+jours+' jour'+(jours>1?'s':'')+')']]){const c=h('div',null,null,tete);h('b',null,String(n),c);h('span',null,t,c)}
+ temps(V,a,b,vue);
+ const g=h('div','g337',null,vue);
+ const dx=compter(pts,x=>x.dx),c1=carte('Diagnostics','patients, cliquer pour voir la liste',g);barres(dx.slice(0,14),pts.length,c1,true);
+ if(dx.length>14)h('p','vide337','et '+(dx.length-14)+' autres diagnostics plus rares',c1);
+ const doute=compter(pts,x=>[...x.doute].filter(n=>!x.dx.has(n)));if(doute.length)h('p','vide337','À confirmer, non comptés : '+doute.slice(0,6).map(x=>x[0]+' ('+x[1]+')').join(', '),c1);
+ const c2=h('div','pile337',null,g);
+ if(ouvert&&dx.some(x=>x[0]===ouvert)){
+  const L=pts.filter(x=>x.dx.has(ouvert)).sort((x,y)=>y.d.localeCompare(x.d)),c=carte(ouvert,L.length+' patient'+(L.length>1?'s':''),c2);c.classList.add('liste337');
+  for(const x of L){const q=h('button','l337',null,c);q.type='button';h('b',null,x.p.nom,q);const n=age(x.p.ddn,x.d);h('span',null,[n>=0?n+' ans':'','vu le '+fr(x.d)].filter(Boolean).join(' · '),q);q.onclick=()=>window.reg325.dossier(x.p.id)}
+ }
+ barres(compter(V,v=>v.ex),V.length,carte('Examens réalisés','consultations',c2));
+ const q=carte('Âge et sexe','patients',c2),A=[['Moins de 16 ans',0,15],['16 à 39 ans',16,39],['40 à 64 ans',40,64],['65 à 79 ans',65,79],['80 ans et plus',80,120]].map(([n,i,j])=>[n,pts.filter(x=>{const y=age(x.p.ddn,x.d);return y>=i&&y<=j}).length]).filter(x=>x[1]);
+ const H=pts.filter(x=>x.p.sexe==='Masculin').length,F=pts.filter(x=>x.p.sexe==='Féminin').length;
+ barres([['Hommes',H],['Femmes',F]].filter(x=>x[1]).concat(A),pts.length,q);
+ barres(compter(V,v=>v.motifs).slice(0,8),V.length,carte('Motifs les plus fréquents','consultations',c2));
+}
+window.stats337={montrer(z,on){vue=z;z.hidden=!on;if(on){memo=null;peindre()}},peindre(){memo=null;peindre()},lire};
+})();
+</script>
 <script id="rdv325-code">
 /* V325 · rendez-vous : donner un RDV depuis la liste, limite de 10 par jour, liste d'attente du jour.
    Un RDV = une fiche « _rdv325-… » du même stockage (jamais comptée comme une consultation, reprise par l'export).
@@ -46370,18 +46543,18 @@ function initialiser(){
  const neufPatient=by('reg-new'),boite=h('div','haut325');neufPatient.before(boite);
  bt('+ Donner un RDV','s',()=>ouvrir(),boite).id='rdv325-donner';boite.append(neufPatient);
  const o=h('div','ong325');o.setAttribute('role','tablist');dlg.querySelector('.reg-top').after(o);
- onglets.patients=bt('Patients','p325',()=>changer('patients'),o);onglets.rdv=bt('Rendez-vous','p325',()=>changer('rdv'),o);
+ onglets.patients=bt('Patients','p325',()=>changer('patients'),o);onglets.rdv=bt('Rendez-vous','p325',()=>changer('rdv'),o);onglets.stats=bt('Statistiques','p325',()=>changer('stats'),o);
  for(const b of Object.values(onglets))b.setAttribute('role','tab');
- vue=h('section');vue.id='vue325';dlg.querySelector('.reg-table').before(vue);
+ vue=h('section');vue.id='vue325';dlg.querySelector('.reg-table').before(vue);const z337=h('section');z337.id='vue337';z337.hidden=true;vue.after(z337);
  document.addEventListener('click',e=>{if(!e.target.closest?.('.menu325,.plus325'))document.querySelector('.menu325')?.remove()},true);
  changer('patients');
  new MutationObserver(()=>{if(dlg.open)charger().then(peindre)}).observe(dlg,{attributes:true,attributeFilter:['open']});
- new MutationObserver(()=>{memo=null;peindre();bande()}).observe(by('liste'),{childList:true});
+ new MutationObserver(()=>{memo=null;peindre();window.stats337.peindre();bande()}).observe(by('liste'),{childList:true});
  const debut=setInterval(()=>{if(window.cardioLocalCollection){clearInterval(debut);charger().then(()=>{peindre();bande()})}},150);setTimeout(()=>clearInterval(debut),20000);
  addEventListener('visibilitychange',()=>{if(!document.hidden)charger().then(()=>{peindre();bande()})});
  let t;for(const n of ['click','change','cardio-record-loaded','cardio-record-saved','cardio-record-cleared'])document.addEventListener(n,()=>{clearTimeout(t);t=setTimeout(bande,150)},true);
 }
-function changer(m){mode=m;if(m==='rdv')jourVu='';dlg.classList.toggle('jour325',m==='rdv');by('reg-title').textContent=m==='rdv'?'Rendez-vous':'Liste des patients';for(const [k,b] of Object.entries(onglets))b.setAttribute('aria-selected',k===m);peindre()}
+function changer(m){mode=m;if(m==='rdv')jourVu='';dlg.classList.toggle('jour325',m==='rdv');dlg.classList.toggle('stat337',m==='stats');window.stats337.montrer(by('vue337'),m==='stats');by('reg-title').textContent=m==='rdv'?'Rendez-vous':m==='stats'?'Statistiques':'Liste des patients';for(const [k,b] of Object.entries(onglets))b.setAttribute('aria-selected',k===m);peindre()}
 const absents=T=>T.filter(r=>!r.vu&&r.date<auj()&&r.date>=plus(auj(),-90)).sort((a,b)=>b.date.localeCompare(a.date));
 function peindre(){
  if(!vue)return;
@@ -46522,7 +46695,7 @@ function dessiner(){
  bt('Annuler','s',()=>E.close(),pied);const e1=bt('Enregistrer','s',()=>garder(false),pied),e2=bt('','ok325',()=>garder(true),pied);
  function etat(){
   const n=(F.bio||[]).length+lignes(F.bioa).length;bb.textContent='Bilan'+(n?' ('+n+')':'')+(F.bilanOuvert?' ▴':' ▾');bb.setAttribute('aria-pressed',n>0);bb.setAttribute('aria-expanded',!!F.bilanOuvert);
-  const a5=1+(n?1:0),a4=(F.app||[]).includes('am');e2.textContent='Enregistrer et imprimer ('+a5+' A5'+(a4?' + 1 A4':'')+')';
+  const a5=1+(n?1:0),a4=(F.app||[]).includes('am');e2.textContent='Enregistrer et imprimer ('+(a5+(a4?1:0))+' A5)';
   e1.disabled=e2.disabled=!F.nom.trim()||!iso(F.date);
  }
  async function garder(imp){
@@ -46569,12 +46742,12 @@ async function envoyer(pages){
 async function imprimer(r){
  const a5=[page('rdv',feuilleRdv(r),'A5')];
  if(r.bio?.length||lignes(r.bioa).length)a5.push(page('bio',feuilleBilan(r),'A5'));
+ if((r.app||[]).includes('am'))a5.push(page('am',documentBlocksHTML(amDoc('Arabe',reglageAm(r.nom)),'am'),'A5'));
  await envoyer(a5);
- if((r.app||[]).includes('am')){await new Promise(f=>setTimeout(f,300));await envoyer([page('am',documentBlocksHTML(amDoc('Arabe',reglageAm(r.nom)),'am'),'A4')])}
 }
 function imprimerListe(d,L){
  const x=t=>String(t??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
- return envoyer([page('rdvliste','<h2 style="text-align:center">Rendez-vous du '+x(long(d))+'</h2><table class="liste325"><tr><th></th><th>Patient</th><th>Âge</th><th>Téléphone</th><th>Examens attendus</th></tr>'+L.map((r,i)=>'<tr><td>'+(i+1)+'</td><td><b>'+x(r.nom)+'</b></td><td>'+x(r.g?ageDe(r.g.ddn):'nouveau')+'</td><td>'+x(r.tel)+'</td><td>'+x(attendus(r).join(', '))+'</td></tr>').join('')+'</table>','A4')]);
+ return envoyer([page('rdvliste','<h2 style="text-align:center">Rendez-vous du '+x(long(d))+'</h2><table class="liste325"><tr><th></th><th>Patient</th><th>Âge</th><th>Téléphone</th><th>Examens attendus</th></tr>'+L.map((r,i)=>'<tr><td>'+(i+1)+'</td><td><b>'+x(r.nom)+'</b></td><td>'+x(r.g?ageDe(r.g.ddn):'nouveau')+'</td><td>'+x(r.tel)+'</td><td>'+x(attendus(r).join(', '))+'</td></tr>').join('')+'</table>','A5')]);
 }
 
 /* ---------- sauvegarde et suppression ---------- */
@@ -46656,6 +46829,20 @@ function fenetre(){
  if(!E){E=h('dialog');E.id='tel327';E.setAttribute('aria-labelledby','titre327');document.body.append(E);E.addEventListener('keydown',e=>e.stopPropagation())}
  dessiner();if(!E.open)E.showModal();
 }
+/* second PC : reprendre le lien et le code du premier, sans toucher à Google */
+function autrePC(ou){
+ const s=h('section','pc330',null,ou);h('strong',null,'Déjà installé sur un autre PC ?',s);
+ h('p','note327','Sur cet autre PC : « Téléphone », puis « Copier le lien ». Collez-le ici. Ne faites pas les étapes 1 à 3.',s);
+ const l=h('form','l325',null,s),i=h('input',null,null,l);i.type='password';i.placeholder='Lien copié sur l’autre PC';i.setAttribute('aria-label','Lien copié sur l’autre PC');i.autocomplete='off';
+ const ok=h('button','ok325','Relier ce PC',l),m=h('p','etat327','',s);m.setAttribute('role','status');
+ l.onsubmit=async e=>{e.preventDefault();let url='',code='';
+  try{const u=new URL(i.value.trim());code=u.searchParams.get('k')||'';url=u.origin+u.pathname}catch{}
+  if(!URLG.test(url)||!/^[0-9a-f]{32}$/.test(code)){m.textContent='⚠ Ce lien ne convient pas : utilisez « Copier le lien » sur l’autre PC.';return}
+  ok.disabled=true;m.textContent='Essai en cours…';
+  try{await poste(url,{k:code});garde(CLE327,{url,code});vu={};plan=cfg='';sansM=new Set();dessiner();await synchro()}
+  catch(x){ok.disabled=false;m.textContent=x.message==='code'?'⚠ Lien refusé : recopiez-le sur l’autre PC.':'⚠ Pas de réponse. Vérifiez internet.'}
+ };
+}
 function dessiner(){
  E.replaceChildren();h('h2',null,'Rendez-vous sur le téléphone',E).id='titre327';
  const pied=()=>{const p=h('div','pied327',null,E);return p};
@@ -46672,6 +46859,7 @@ function dessiner(){
   const p=pied();bt('Arrêter la liaison','s',()=>{if(!confirm('Arrêter la liaison avec le téléphone ? Les rendez-vous restent sur le PC. La page du téléphone reste en ligne tant que vous ne supprimez pas le projet dans Google Apps Script.'))return;localStorage.removeItem(CLE327);vu={};sansM=new Set();ancien=false;plan=cfg='';quand=0;souci='';dessiner();peindreEtat()},p);
   const c=bt('Copier le lien','s',()=>copier(lien,c,'✓ Copié'),p);bt('Échanger maintenant','s',synchro,p);bt('Fermer','ok325',()=>E.close(),p);return;
  }
+ autrePC(E);
  const et=(n,t)=>{const s=h('section','et327',null,E);h('b',null,n,s);const d=h('div',null,null,s);h('strong',null,t,d);return d};
  const a=et(1,'Copier le texte et ouvrir Google'),l1=h('div','l325',null,a),cp=bt('Copier le texte','ok325',()=>copier(script(),cp,'✓ Texte copié'),l1),g=h('a','lien327','Ouvrir Google Apps Script',l1);g.href='https://script.google.com/home/projects/create';g.target='_blank';g.rel='noopener noreferrer';
  const b=et(2,'Dans Google'),o=h('ol',null,null,b);
@@ -46759,7 +46947,7 @@ async function appliquer(id,s,R,L,E){ /* R reçue (null = supprimée), L locale,
   if(!await poser(id,R,L))throw Error('occupé');await noter(id,s,R);return 1}
  /* changée des deux côtés */
  if(id[0]==='_'||id.startsWith(PRE)){
-  if(!E&&R.upd==null||(R.upd||0)>(L.upd||0)){if(!await poser(id,R,L))throw Error('occupé');await noter(id,s,R);return 1}
+  if(!E&&R.upd==null&&!id.startsWith(PRE)||(R.upd||0)>(L.upd||0)){if(!await poser(id,R,L))throw Error('occupé');await noter(id,s,R);return 1}
   await noter(id,s,R);return 0}
  const c=analyser(E&&!E.x?E:null,R,L);
  if(c.conflits.length){litiges.set(id,{s,R,E:E&&!E.x?E:null});return 0}
@@ -47270,7 +47458,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  for (const side of ['top','right','bottom','left']) {
   for (const component of ['width','style','color']) styles.add('border-'+side+'-'+component);
  }
- const classes = new Set(['v122-abnormal','am-instructions','tsa-artery-line','prescription-table','am276','jour276','pat282','nom282','al282','l282','bio282','vide282','cc282','dx282','dg293','dg293a','sch293','tete293','deux293','report-title','report-subtitle','ett-conclusion-title','ett-conclusion-paragraph']);
+ const classes = new Set(['ar336','v122-abnormal','am-instructions','tsa-artery-line','prescription-table','am276','jour276','pat282','nom282','al282','l282','bio282','vide282','cc282','dx282','dg293','dg293a','sch293','tete293','deux293','report-title','report-subtitle','ett-conclusion-title','ett-conclusion-paragraph']);
  const validPattern = /^q-(?:nb-)?(normal|hypo|akine|dyskine|na|isch|necr|mix)$/;
  function safeValue(value) {
   // Only numbers, units, font names and simple colors occur in the generated or edited document.
@@ -48631,19 +48819,27 @@ html body dialog.consultation-page[open][class]{position:fixed!important;inset:0
  let expectedPage=null;
  function connectNextPage(page){
   const index=consultationSteps.findIndex(([id])=>id===page.id);
-  const guided=index===0||page.id===expectedPage;
+  const guided=page.id===expectedPage||!window.retour317?.();
   expectedPage=null;
   if(!guided||index<0||index===consultationSteps.length-1||page.id==='ett-window'&&page.dataset.examType!=='ett')return;
   const next=consultationSteps[index+1],action=document.getElementById(next[1]);
-  const finish=page.querySelector(index===0?'footer button':'[data-finish],.v114-bio-close');
+  const finish=page.querySelector(index===0?'footer button':'[data-finish],.v114-bio-close,#ctl-save');
   if(!action||!finish)return;
-  const oldText=finish.textContent;
-  finish.textContent='Valider → '+action.textContent;
+  if(action.hidden||action.closest('[hidden]'))return;
+  const oldText=finish.textContent,titre='Valider → '+action.textContent;
+  finish.textContent=titre;
   let advance=false;
-  function mark(){advance=true}
+  function mark(){advance=!/^Fermer/.test(finish.textContent)}
+  /* un autre geste après « Valider » (retour au dossier, Échap) annule le passage */
+  function autre(e){if(e.isTrusted&&!(e.type==='keydown'?e.key==='Enter'||e.key===' ':finish.contains(e.target)))advance=false}
   finish.addEventListener('click',mark,true);
+  document.addEventListener('click',autre,true);document.addEventListener('keydown',autre,true);
+  /* l'examen clinique réécrit son bouton à sa dernière étape */
+  const suivi=page.id==='clinical-window'?new MutationObserver(()=>{if(finish.textContent==='Terminer')finish.textContent=titre}):null;
+  suivi?.observe(finish,{childList:true,characterData:true,subtree:true});
   page.addEventListener('close',()=>{
-   finish.removeEventListener('click',mark,true);finish.textContent=oldText;
+   finish.removeEventListener('click',mark,true);suivi?.disconnect();finish.textContent=oldText;
+   document.removeEventListener('click',autre,true);document.removeEventListener('keydown',autre,true);
    if(advance)queueMicrotask(()=>{expectedPage=next[0];action.click()});
   },{once:true});
  }
@@ -48655,7 +48851,7 @@ html body dialog.consultation-page[open][class]{position:fixed!important;inset:0
   if(this.showPopover)this.setAttribute('popover','manual');
   window.resume230?.(this);this.show();
   this.showPopover?.();
-  pages.push(this);isolate();connectNextPage(this);
+  pages.push(this);isolate();const fiche=this;queueMicrotask(()=>{if(fiche.open)connectNextPage(fiche)});
   const bar=document.createElement('nav');
   bar.className='consultation-breadcrumb';bar.setAttribute('aria-label','Retour au dossier');
   const back=document.createElement('button');back.type='button';back.textContent='← Dossier patient';
@@ -49251,7 +49447,7 @@ body>header #ux-save{margin-left:auto!important}
 #consult-workbench .pins229{gap:7px;flex-wrap:wrap}
 #consult-workbench .pins229 button{font-size:13px!important;flex:auto;padding:9px!important}
 #registre .reg-brand{font-weight:650;letter-spacing:-.3px}
-#registre .reg-brand:after{content:"V329";font-size:12px;margin-left:14px;opacity:.85}
+#registre .reg-brand:after{content:"V337";font-size:12px;margin-left:14px;opacity:.85}
 .nav232{display:none}
 .consultation-breadcrumb .pid232{font:600 13px Inter232;margin-left:auto;color:var(--tx);max-width:60%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 @media(min-width:901px){
@@ -49305,8 +49501,8 @@ function sync(){
  }}
 window.addEventListener('load',()=>{
  $('.wrap').prepend(banner)
- document.title='Consultation cardiologie · V329'
- const brand=$('.ux-brand small');if(brand)brand.textContent='V329 · Consultation'
+ document.title='Consultation cardiologie · V337'
+ const brand=$('.ux-brand small');if(brand)brand.textContent='V337 · Consultation'
  sync();setInterval(sync,350);document.addEventListener('change',()=>requestAnimationFrame(sync))
 })
 })()
@@ -50054,7 +50250,7 @@ function paint(s,r,scroll){
  if(s.key!==key){
  s.key=key
  const selectors=marked.map(x=>s.scope+'>:nth-child('+x.index+')')
- s.highlight.textContent=selectors.length?'@media screen{'+selectors.join(',')+'{background-color:#dcf4ef!important;box-shadow:inset 3px 0 #00867b;border-radius:4px;color:#153f41!important}}':''
+ s.highlight.textContent=selectors.length?'@media screen{'+selectors.join(',')+'{background-color:#dcf4ef!important;box-shadow:-5px 0 #dcf4ef,-8px 0 #00867b;color:#153f41!important}}':''
  }
  const label=first?names[r.k]:'Ouvrir une rubrique'
  if(s.select.options[0]&&s.select.options[0].textContent!==label)s.select.options[0].textContent=label
@@ -50304,7 +50500,7 @@ body>header .ux-actions #fiche-modifier-identite,body .desk-top time{display:non
 #consult-workbench .desk-links button:not([hidden]){border-radius:8px}
 html body .patient232{padding-block:12px}
 html body #registre .reg-brand{background:var(--card);color:var(--tx);border-bottom:1px solid var(--bd);box-shadow:0 2px 6px #172d4308}
-html body #registre .reg-brand::after{content:"V329";color:var(--ac);background:var(--ac2);border-radius:6px;padding:4px 8px}
+html body #registre .reg-brand::after{content:"V337";color:var(--ac);background:var(--ac2);border-radius:6px;padding:4px 8px}
 html body #registre .reg-top h1{font:700 clamp(21px,2vw,28px) var(--font238);letter-spacing:-.04em}
 html body #registre table{font-family:var(--font238)}
 html body #registre th{background:var(--soft238);font-size:13px}
@@ -52547,8 +52743,13 @@ function depart(){
  const saut=el('span','saut253',null,co),pr=nombre(co,'ek_pr','PR','ms');nombre(co,'ek_qrs','QRS','ms');
  maj.push(()=>{const s=sansPR253();pr.hidden=s;bavs[0].hidden=bavs[1].hidden=s});
  /* repolarisation et onde Q, avec territoire seulement si besoin */
- const DERIV256={Septal:'V1–V2',Antérieur:'V3–V4',Latéral:'I, aVL, V5–V6',Inférieur:'II, III, aVF',Postérieur:'V7–V9','Ventricule droit':'V3R–V4R'},COURT256={'Ventricule droit':'VD',Postérieur:'Postér.',Antérieur:'Antér.',Inférieur:'Infér.',Latéral:'Latér.'};
- const territoire=(section,nom,k,actif)=>{const z=el('div','t253',null,section);el('span','',nom,z);for(const c of cases(k))coche(z,k,c.value,COURT256[c.value]||c.value,c.value+(DERIV256[c.value]?' · '+DERIV256[c.value]:''));maj.push(()=>z.hidden=!actif());return z};
+ const DERIV256={Septal:'V1–V2',Antérieur:'V3–V4','Antérieur étendu':'V1–V6, I, aVL',Latéral:'I, aVL, V5–V6',Inférieur:'II, III, aVF',Postérieur:'V7–V9','Ventricule droit':'V3R–V4R'},COURT256={'Ventricule droit':'VD',Postérieur:'Postér.',Antérieur:'Antér.','Antérieur étendu':'Antér. étendu',Inférieur:'Infér.',Latéral:'Latér.'};
+ const territoire=(section,nom,k,actif)=>{const z=el('div','t253',null,section);el('span','',nom,z);for(const c of cases(k))coche(z,k,c.value,COURT256[c.value]||c.value,c.value+(DERIV256[c.value]?' · '+DERIV256[c.value]:''));maj.push(()=>z.hidden=!actif());
+  /* « antérieur étendu » comprend septal, antérieur et latéral : l'un remplace les autres */
+  z.addEventListener('click',e=>{const b=e.target.closest('button'),x=b&&cases(k).find(c=>(COURT256[c.value]||c.value)===b.textContent);if(!x?.checked)return;
+   const ote=x.value===ETENDU336?PARTS336:PARTS336.includes(x.value)?[ETENDU336]:[];for(const c of coches(k))if(ote.includes(c.value)){c.checked=false;fire(c)}});
+  return z};
+ const ETENDU336='Antérieur étendu',PARTS336=['Septal','Antérieur','Latéral'];
  /* V256 · repolarisation : une ligne, puis les détails de l'anomalie cochée */
  const re=ligne('Repolarisation'),aST=x=>coches('ek_st').some(c=>c.value===x),aOnde=()=>coches('ek_st').length>0||!!val('ek_tf')||coches('ek_tx').length>0||!!val('ek_u');
  const menage=()=>{
@@ -52584,7 +52785,7 @@ function depart(){
  for(const [x,k,t] of [['Onde T négative','ek_t','T négative'],...FORMES257]){
   const z=territoire(bloc,t,k,()=>k==='ek_t'?aST('Onde T négative'):aT257(x));
   /* un territoire n'a qu'un aspect : le choisir ici le retire des autres */
-  z.addEventListener('click',()=>{const pris=coches(k).map(c=>c.value);for(const a of ['ek_t',...FORMES257.map(f=>f[1])])if(a!==k)for(const c of coches(a))if(pris.includes(c.value)){c.checked=false;fire(c)}});
+  z.addEventListener('click',()=>{const pris=coches(k).map(c=>c.value);if(pris.includes(ETENDU336))pris.push(...PARTS336);else if(pris.some(x=>PARTS336.includes(x)))pris.push(ETENDU336);for(const a of ['ek_t',...FORMES257.map(f=>f[1])])if(a!==k)for(const c of coches(a))if(pris.includes(c.value)){c.checked=false;fire(c)}});
  }
  const ctx=el('div','t253',null,bloc);maj.push(()=>ctx.hidden=!aOnde());
  el('span','','Secondaire',ctx);for(const [x,t] of [['BBG'],['BBD'],['HVG'],['Électro-entraînement','Stimulation']])choix(ctx,'ek_sec',x,t||x,'Repolarisation secondaire : '+x);trait(ctx);
@@ -53923,6 +54124,7 @@ const haut=el('div','haut265',null,face);
 const cherche=el('input','cherche265',null,haut);cherche.type='search';cherche.placeholder='Chercher ou écrire un diagnostic, puis Entrée';cherche.setAttribute('aria-label','Chercher ou écrire un diagnostic');cherche.autocomplete='off';
 const libre=el('button','p265 fort265','',haut);libre.type='button';
 const reprise=el('button','p265 fort265','',haut);reprise.type='button';
+const prio332=el('div','choisis265 prio332',null,face);
 const indices=el('div','l265',null,face);
 const liste=el('div','liste265',null,face);
 const puces=[],places=new Map();
@@ -53954,9 +54156,10 @@ libre.onclick=()=>valider(cherche.value.trim());
 /* diagnostics choisis : les précisions s'ouvrent sous la famille, les diagnostics libres sous « Autres » */
 function dessinerChoisis(d){
  const actif=document.activeElement,garde=liste.contains(actif)?[actif.dataset.cle,actif.selectionStart]:null;
- for(const p of places.values())p.replaceChildren();
+ prio332.replaceChildren();for(const p of places.values())p.replaceChildren();
+ queueMicrotask(()=>{const R=[...prio332.children];d.dx.forEach((x,i)=>{if(x.s&&R[i])prio332.append(R[i])})});
  d.dx.forEach((x,i)=>{
-  const r=el('div','dxl265',null,places.get(CATALOGUE265.get(x.n)?.famille)||places.get('Autres')),t=el('div','titre265',null,r);
+  const r=el('div','dxl265',null,prio332),t=el('div','titre265',null,r);
   el('b',null,x.n,t);
   if(d.dx.length>1){
    if(i===0)el('span','role265','Principal',t);
@@ -54662,8 +54865,8 @@ function dossierChron272(){
 }
 /* « une affection » ou « des affections », selon ce qui est choisi */
 function plurielChron272(){
- const x=parts272(v('pathch')),connus=new Set([...CHRON272,...dossierChron272()].map(cle272));
- return x.length>1&&x.filter(y=>connus.has(cle272(y))).length>1;
+ const x=parts272(v('pathch')),connus=new Set([...CHRON272,...dossierChron272()].map(base332));
+ return x.length>1&&x.filter(y=>connus.has(base332(y))).length>1;
 }
 function texteChron272(){
  const x=parts272(v('pathch'));
@@ -54678,12 +54881,12 @@ const installer=()=>{
  let etat='';
  const taille=()=>{if(champ.offsetParent){champ.style.height='auto';champ.style.height=champ.scrollHeight+2+'px'}};
  function basculer(nom){
-  const x=parts272(champ.value),i=x.findIndex(y=>cle272(y)===cle272(nom));
+  const x=parts272(champ.value),i=x.findIndex(y=>base332(y)===base332(nom));
   if(i<0)x.push(nom);else x.splice(i,1);
   champ.value=x.join(', ');champ.dispatchEvent(new Event('input',{bubbles:true}));champ.dispatchEvent(new Event('change',{bubbles:true}));dessiner();
  }
  function dessiner(){
-  const d=dossierChron272(),pris=new Set(parts272(champ.value).map(cle272)),s=JSON.stringify([d,[...pris]]);
+  const d=dossierChron272(),pris=new Set(parts272(champ.value).map(base332)),s=JSON.stringify([d,champ.value]);
   taille();if(s===etat)return;etat=s;
   const actif=zone.contains(document.activeElement)?document.activeElement.textContent:'';
   zone.replaceChildren();
@@ -54691,8 +54894,9 @@ const installer=()=>{
   for(const [titre,noms] of [['Dans le dossier',d],['Autres',CHRON272.filter(n=>!dansD.has(cle272(n)))]]){
    if(!noms.length)continue;
    const l=el('div','lig272',null,zone);el('b',null,d.length?titre:'',l).hidden=!d.length;const c=el('div','ch272',null,l);
-   for(const n of noms){const b=el('button','s p272',n,c);b.type='button';b.setAttribute('aria-pressed',String(pris.has(cle272(n))));b.onclick=()=>basculer(n)}
+   for(const n of noms){const b=el('button','s p272',n,c);b.type='button';b.setAttribute('aria-pressed',String(pris.has(base332(n))));b.onclick=()=>basculer(n)}
   }
+  precisions332(zone,champ,dessiner);
   if(actif)[...zone.querySelectorAll('button')].find(b=>b.textContent===actif)?.focus({preventScroll:true});
  }
  const avant=window.refreshConsultDocuments;
@@ -54844,7 +55048,7 @@ const installer=()=>{
   champModeles.value=avant.size?JSON.stringify([...avant]):'';
   dire(ck1.querySelector('input'),'input','change');dire($('bioa'),'input');window.refreshConsultDocuments();
  }
- const modeles=el('div','modeles273');zoneBio.before(modeles);modeles.classList.add('document-wide');
+ const modeles=el('div','modeles273');zoneBio.after(modeles);modeles.classList.add('document-wide');zoneBio.classList.add('bio336');
  let vue='';
  function dessinerModeles(){
   const A=bilans273(),c=contexte273(),prop=A.filter(m=>{try{return m.si?.(c)}catch{return false}}),act=new Set(actifs());
@@ -56347,7 +56551,7 @@ document.addEventListener('change',e=>{if(e.target.matches?.('input[data-g="ts_i
 /* V282 · impression et PDF du compte rendu : noir pur à l'impression, bleu foncé dans le PDF,
    nom du patient rappelé et pages numérotées, dernière place gagnée en resserrant jusqu'à 8 %. */
 (()=>{
-const MM=96/25.4,L=184,H1=276,HN=270,PIED='EPH d’Aoulef · Médecine interne / Cardiologie';
+const MM=96/25.4,L=130,H1=192,HN=187,PIED='EPH d’Aoulef · Médecine interne / Cardiologie';
 const estCR=el=>['cr','ett','ts','mia','miv','tv','ctlr'].includes(el?.dataset?.d)&&!el.closest('#v127-print');
 function copie(el,extra=''){
  const hote=document.createElement('div'),c=el.cloneNode(true);
@@ -56356,10 +56560,10 @@ function copie(el,extra=''){
  hote.append(c);document.body.append(hote);return {c,fin:()=>hote.remove()};
 }
 /* 1 : tient sur une page ; < 1 : tient en resserrant ; 0 : plusieurs pages */
-function echelle(el,extra){
+function echelle(el,extra,min){
  const {c,fin}=copie(el,extra);
  try{
-  for(let z=1;z>=.915;z-=.02){c.style.width=L*MM/z+'px';if(c.getBoundingClientRect().height*z<=H1*MM-4)return z}
+  for(let z=1;z>=(min||(el.dataset.d==='cr'?.915:.815));z-=.02){c.style.width=L*MM/z+'px';if(c.getBoundingClientRect().height*z<=H1*MM-4)return z}
   return 0;
  }finally{fin()}
 }
@@ -56376,10 +56580,10 @@ let page='';
 function avant(){
  const el=visible();if(document.getElementById('v127-print')||!estCR(el))return;
  const css=s=>'"'+String(s).replace(/[\\"]/g,'\\$&').replace(/[\n\r\f<]/g,' ')+'"',{g,d}=repere(el),c=document.body.classList.contains('pdf282')?'#17375e':'#000';
- const haut=(t,x,gras)=>'@'+t+'{content:'+css(x)+';font:'+(gras?'bold ':'')+'9pt Calibri,Carlito,Arial,sans-serif;color:'+(gras?c:'#000')+';border-bottom:.6pt solid '+c+';vertical-align:bottom;padding-bottom:1mm;margin-bottom:3mm}';
- const bas=(t,x)=>'@'+t+'{content:'+x+';font:9pt Calibri,Carlito,Arial,sans-serif;color:#000}';
+ const haut=(t,x,gras)=>'@'+t+'{content:'+css(x)+';font:'+(gras?'bold ':'')+'8pt Calibri,Carlito,Arial,sans-serif;color:'+(gras?c:'#000')+';border-bottom:.6pt solid '+c+';vertical-align:bottom;padding-bottom:1mm;margin-bottom:3mm}';
+ const bas=(t,x)=>'@'+t+'{content:'+x+';font:8pt Calibri,Carlito,Arial,sans-serif;color:#000}';
  page=document.getElementById('pg').textContent;
- document.getElementById('pg').textContent='@page{size:A4;margin:15mm 13mm 12mm;'+haut('top-left',g,1)+haut('top-right',d?intitule293(el)+d:intitule293(el).replace(/(, référence)? du $/,''))+bas('bottom-left',css(PIED))+bas('bottom-right','"Page " counter(page) "/" counter(pages)')+'}@page:first{margin-top:9mm;@top-left{content:none;border:0}@top-right{content:none;border:0}}';
+ document.getElementById('pg').textContent='@page{size:A5;margin:11mm 9mm 9mm;'+haut('top-left',g,1)+haut('top-right',d?intitule293(el)+d:intitule293(el).replace(/(, référence)? du $/,''))+bas('bottom-left',css(PIED))+bas('bottom-right','"Page " counter(page) "/" counter(pages)')+'}@page:first{margin-top:8mm;@top-left{content:none;border:0}@top-right{content:none;border:0}}';
  const z=echelle(el);if(z&&z<1)el.style.zoom=z;
 }
 function apres(){
@@ -56392,12 +56596,12 @@ window.addEventListener('beforeprint',avant);window.addEventListener('afterprint
 const rgb=t=>{const m=/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(t||'');return m&&m[4]!=='0'?[m[1]/255,m[2]/255,m[3]/255]:null};
 const estTitre=n=>/^H[1-4]$/.test(n.tagName)||n.classList.contains('hospital-head')||n.classList.contains('cc282')||n.classList.contains('pat282');
 window.pdfCompteRendu282=async()=>{
- const pv=document.getElementById('pv'),z=echelle(pv,'font-family:Arial,Helvetica,sans-serif!important;font-kerning:none;font-variant-ligatures:none;--t282:11pt;')||1,{g,d}=repere(pv);
- const intitule=intitule293(pv),{c,fin}=copie(pv,'font-family:Arial,Helvetica,sans-serif!important;font-kerning:none;font-variant-ligatures:none;--t282:11pt;');
+ const pv=document.getElementById('pv'),z=echelle(pv,'font-family:Arial,Helvetica,sans-serif!important;font-kerning:none;font-variant-ligatures:none;--t282:9.5pt;',pv.dataset.d==='cr'?0:.77)||1,{g,d}=repere(pv);
+ const intitule=intitule293(pv),{c,fin}=copie(pv,'font-family:Arial,Helvetica,sans-serif!important;font-kerning:none;font-variant-ligatures:none;--t282:9.5pt;');
  c.style.width=L*MM/z+'px';document.body.classList.add('pdf282');
  try{
   await Promise.all([...c.querySelectorAll('img')].map(i=>i.decode?.().catch(()=>{})));
-  const P=await createLocalPdf('a4',1),k=z/MM,mx=13,o=c.getBoundingClientRect(),marge=2;
+  const P=await createLocalPdf('a5',1),k=z/MM,mx=9,o=c.getBoundingClientRect(),marge=2;
   /* sections, puis pages : une section passe entière à la page suivante si elle y tient */
   const enfants=[...c.children],G=[];let titres=true;
   for(const n of enfants){const t=estTitre(n);if(!G.length||t&&!titres)G.push([]);G.at(-1).push(n);titres=t}
@@ -56407,13 +56611,13 @@ window.pdfCompteRendu282=async()=>{
   for(const s of G){
    const a=haut(s[0]),b=bas(s.at(-1));
    if(b-debut<=capacite+marge)continue;
-   if(b-a<=HN/k){tourner(a);continue}
+   if(b-a<=HN/k&&a-debut>capacite*.7){tourner(a);continue}
    const atomes=s.flatMap(lignes);
    atomes.forEach((n,i)=>{if(bas(n)-debut>capacite&&haut(n)>debut){let j=i;while(j>0&&estTitre(atomes[j-1])&&haut(atomes[j-1])>debut)j--;tourner(haut(atomes[j]))}});
   }
   const pageDe=y=>{let i=pages.length-1;while(i&&y<pages[i]-1)i--;return i};
   for(let i=1;i<pages.length;i++)P.addPage();
-  const place=y=>{const i=pageDe(y);P.goTo(i);return (i?15:9)+(y-pages[i])*k},X=x=>mx+(x-o.left)*k;
+  const place=y=>{const i=pageDe(y);P.goTo(i);return (i?11:8)+(y-pages[i])*k},X=x=>mx+(x-o.left)*k;
   /* fonds et filets */
   for(const e of c.querySelectorAll('*')){
    if(e.closest('svg')||e.tagName==='IMG')continue;
@@ -56456,8 +56660,8 @@ window.pdfCompteRendu282=async()=>{
   /* rappel du patient et numéros de page */
   for(let i=0;i<pages.length;i++){
    P.goTo(i);
-   if(i){P.setFont('helvetica','bold').setFontSize(8.5);P.couleur([.09,.215,.37]);P.text(g,mx,10.6);P.setFont('helvetica','normal');P.couleur([0,0,0]);P.text(d?intitule+d:intitule.replace(/(, référence)? du $/,''),210-mx,10.6,{align:'right'});P.trait(mx,12,210-mx,12,.2,[.09,.215,.37])}
-   P.setFont('helvetica','normal').setFontSize(8.5);P.couleur([0,0,0]);P.text(PIED,mx,291);P.text('Page '+(i+1)+'/'+pages.length,210-mx,291,{align:'right'});
+   if(i){P.setFont('helvetica','bold').setFontSize(8.5);P.couleur([.09,.215,.37]);P.text(g,mx,7.6);P.setFont('helvetica','normal');P.couleur([0,0,0]);P.text(d?intitule+d:intitule.replace(/(, référence)? du $/,''),148-mx,7.6,{align:'right'});P.trait(mx,9,148-mx,9,.2,[.09,.215,.37])}
+   P.setFont('helvetica','normal').setFontSize(8.5);P.couleur([0,0,0]);P.text(PIED,mx,205);P.text('Page '+(i+1)+'/'+pages.length,148-mx,205,{align:'right'});
   }
   return P;
  }finally{document.body.classList.remove('pdf282');fin()}
@@ -57183,7 +57387,7 @@ window.centrage294=el=>CERT.includes(el?.dataset?.d)?Math.max(0,(libre(el)-10*MM
 const poses=new Map();
 window.addEventListener('beforeprint',()=>{
  for(const el of document.querySelectorAll('#pv,#doc-archive-preview,#v127-print>.pv')){
-  const t=el.querySelector('h2');if(!t||poses.has(t))continue;
+  let t=el.querySelector('h2');if(t&&['ord','rdv'].includes(el.dataset.d))t=t.nextElementSibling;if(!t||poses.has(t))continue;
   const y=window.centrage294(el);if(!y)continue;
   poses.set(t,t.getAttribute('style'));
   const z=Number(el.style.zoom)||1,m=parseFloat(getComputedStyle(t).marginTop)||0;
@@ -57256,7 +57460,23 @@ const puces=[['HTA','Hypertension artérielle'],['Diabète','Diabète'],['Dyslip
  const b=el('button','p297',court,dx);b.title=x[1];b.onclick=()=>{window.dx297.bascule(x[1]);peindre()};
  return {b,nom:x[1]};
 });
-const autre=el('button','p297 a297','Autre…',dx);autre.onclick=()=>$('fiche-synthese')?.click();
+const autre=el('button','p297 a297','Autre…',dx);
+/* les diagnostics choisis d'abord, par priorité : urgences et cœur, puis vaisseaux, puis facteurs de risque */
+const PRIO334=[/coronarien aigu/,/^Insuffisance cardiaque/,/Fibrillation|Flutter/,/coronarien chronique|Infarctus/,null,/AOMI/,/St[ée]nose carotid/,/Hypertension art/,/Diab[èe]te/,/Dyslipid/,/Ob[ée]sit/];
+const rang334=n=>{const k=PRIO334.findIndex(re=>re&&re.test(n));return k<0?PRIO334.indexOf(null):k};
+const autres334=new Map();let ordre334='';
+const trier334=L=>{
+ for(const n of L)if(!puces.some(p=>p.nom===n)&&!autres334.has(n)){
+  let court=n;try{court=CATALOGUE265.get(n)?.court||n}catch{}
+  const b=el('button','p297',court,dx);b.title=n;b.onclick=()=>{window.dx297.bascule(n);peindre()};autres334.set(n,b);ordre334='';
+ }
+ for(const [n,b] of autres334)if(!L.includes(n)){b.remove();autres334.delete(n);ordre334=''}
+ const choisis=[...L].sort((a,b)=>rang334(a)-rang334(b)),cle=choisis.join('|')||'-';
+ if(cle===ordre334)return;ordre334=cle;
+ for(const n of choisis)dx.append(puces.find(p=>p.nom===n)?.b||autres334.get(n));
+ for(const p of puces)if(!L.includes(p.nom))dx.append(p.b);
+ dx.append(autre);
+};autre.onclick=()=>$('fiche-synthese')?.click();
 const tete=document.querySelector('.patient232');
 function peindre(){
  bandeau.hidden=!val('nom')||val('mode')==='Pédiatrique';
@@ -57264,6 +57484,8 @@ function peindre(){
  const d=val('dfg');dfg.textContent=d?'DFGe '+d:'';
  const L=window.dx297?.liste()||[];
  for(const {b,nom} of puces)b.setAttribute('aria-pressed',String(L.includes(nom)));
+ trier334(L);
+ for(const b of autres334.values())b.setAttribute('aria-pressed','true');
 }
 if(tete){tete.append(bandeau);setInterval(peindre,500);peindre()}
 
@@ -58159,6 +58381,7 @@ const aller=()=>{
  setTimeout(()=>document.getElementById('fiche-decision')?.click(),60);
 };
 const ouverte=()=>!!document.getElementById('decision-window')?.open;
+window.retour317=()=>retour;
 window.retourDecision317=()=>{retour=true;document.getElementById('decision-window')?.close()};
 document.addEventListener('click',e=>{
  /* boutons du bureau et liens du menu latéral */
@@ -58408,4 +58631,367 @@ document.addEventListener('change',()=>setTimeout(maj),true);setInterval(maj,500
 if(document.readyState==='complete')setTimeout(lance,200);else window.addEventListener('load',()=>setTimeout(lance,200));
 })();
 </script>
+<script id="v330-code">
+/* ETT de l'adulte sur deux colonnes : à gauche les cavités ; à droite les valves, l’aorte et la VCI ; cinétique et conclusion sur toute la largeur */
+{const w=document.getElementById('ett-window'),m=document.getElementById('mode'),large=matchMedia('(min-width:1600px)');
+ let suivi=new Map(),attente=0;
+ const placer=()=>{attente=0;const f=w.querySelector('#form'),on=!!f&&w.open&&w.dataset.examType==='ett'&&m.value!=='Pédiatrique'&&large.matches;
+  w.classList.toggle('deux330',on);
+  const L=on?[...f.children].filter(e=>e.offsetHeight&&e.localName!=='dialog'):[];
+  for(const e of suivi.keys())if(!L.includes(e)){ro.unobserve(e);e.style.removeProperty('grid-area');delete e.dataset.p330;suivi.delete(e)}
+  let g=1,d=1,vg=false;
+  for(const e of L){
+   if(!suivi.has(e)){suivi.set(e,1);ro.observe(e)}
+   const h=e.offsetHeight+6,plein=!!e.querySelector('#bull,#concl')||e.localName!=='details';let col='1/2',r;
+   if(plein){r=Math.max(g,d);g=d=r+h;col='1/3'}
+   else if(e.classList.contains('valve259')||e.querySelector('#fevg,#an,#vcie')){r=d;d+=h;col='2/3'}
+   else{r=g;g+=h}
+   const z=r+' / '+col.split('/')[0]+' / span '+h+' / '+col.split('/')[1];if(e.dataset.p330!==z||!e.style.gridArea){e.dataset.p330=z;e.style.setProperty('grid-area',z,'important')}
+  }};
+ const bientot=()=>{if(!attente)attente=requestAnimationFrame(placer)},ro=new ResizeObserver(bientot);
+ new MutationObserver(bientot).observe(w,{attributes:true,childList:true,subtree:true,attributeFilter:['data-exam-type','open','hidden']});
+ m.addEventListener('change',bientot);large.addEventListener('change',bientot);w.addEventListener('close',()=>{cancelAnimationFrame(attente);placer()});placer()}
+</script>
+<style id="v332">
+/* traitement du contrôle : cases de prise */
+html body dialog#ctlv-dialog .ctl261 .hta-rx-row.rx332{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:0 0 5px}
+html body dialog#ctlv-dialog .hta-rx-row.rx332 :is(input,select){box-sizing:border-box;height:30px!important;min-height:0!important;margin:0!important;font-size:13px!important}
+html body dialog#ctlv-dialog .hta-rx-row.rx332>input[data-rx-key=n]{flex:1 1 130px;width:auto!important;font-weight:700}
+html body dialog#ctlv-dialog .hta-rx-row.rx332>select[data-rx-key=d]{flex:0 0 96px;width:96px!important}
+html body dialog#ctlv-dialog .hta-rx-row.rx332>[data-rx-key=t]{flex:0 0 100px;width:100px!important}
+.prises332{display:flex;gap:3px;align-items:center}
+html body dialog#ctlv-dialog .rx332 input.q310{width:40px!important;padding:0!important;text-align:center;font-weight:700}
+.rx332 .q310::placeholder{color:transparent}
+html body dialog#ctlv-dialog .rx332 input.q310.on{background:#86d9cd!important;color:#0f262b!important;border-color:#86d9cd!important}
+html body dialog#ctlv-dialog .rx332 select.rep310{width:96px!important}
+html body dialog#ctlv-dialog .rx332 .c298[data-libre]{width:24px!important;height:30px;padding:0!important}
+html body dialog#ctlv-dialog .rx332>.libre298{display:none;flex:1 1 180px}
+html body dialog#ctlv-dialog .rx332>.libre298 input{width:100%!important}
+html body dialog#ctlv-dialog .rx332.libre302>.libre298{display:block}
+html body dialog#ctlv-dialog .rx332.libre302 :is(.q310,.rep310){display:none}
+html body dialog#ctlv-dialog .ctl261 .rx332>button.s{width:30px!important}
+.col332{display:flex;gap:3px;font-size:11px;font-weight:700;opacity:.75;padding-left:calc(100% - 440px)}
+.col332 span{width:40px;text-align:center;overflow:visible;white-space:nowrap}
+@media(max-width:700px){.col332{display:none}}
+/* bilan du contrôle */
+dialog.bil332{width:min(1100px,96vw);max-height:92dvh;padding:12px}
+.tete332{display:flex;gap:12px;align-items:center}.tete332 h2{margin:0}.tete332 small{flex:1;color:var(--mu)}
+.tete332 .ok332{width:auto;padding:6px 22px}
+.corps332{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}
+.corps332 h3{margin:8px 0 4px;font-size:13px;color:var(--ac)}
+.l332{display:grid;grid-template-columns:1fr 46px 28px;gap:4px;align-items:center;margin-bottom:2px}
+html body .bil332 .l332 label{display:flex!important;flex-direction:row;align-items:center;justify-content:space-between;gap:6px;margin:0;font-size:12.5px}
+html body .bil332 .l332 input{width:72px!important;height:27px;min-height:0;margin:0;padding:2px 6px;text-align:right}
+.u332{font-size:11px;color:var(--mu)}
+html body .bil332 .n332{width:28px;height:27px;padding:0;background:none;color:var(--tx);border:1px solid var(--bd)}
+html body .bil332 .n332[aria-pressed=true]{background:var(--ac2);border-color:var(--ac);font-weight:700}
+.i332{grid-column:1/-1;color:#e8a33d;font-size:11.5px}.i332:empty{display:none}
+html body .ctl261 .plein332{width:auto;padding:4px 12px;margin:0 0 4px}
+.preop332{display:flex;gap:10px;align-items:center;justify-content:space-between;border:2px solid #e8a33d;border-radius:8px;padding:6px 10px;margin:4px 0}
+.preop332 button{width:auto;padding:4px 16px}
+.prio332{display:flex;flex-direction:column;gap:4px;counter-reset:dx332}
+.prio332:empty{display:none}
+.prio332 .titre265>b::before{counter-increment:dx332;content:counter(dx332) ". "}
+.prec332 i{display:inline-block;width:1px;align-self:stretch;background:var(--bd);margin:0 4px}
+html body .rens332{display:flex!important;gap:8px;align-items:center;margin:0 0 4px}
+html body .rens332 input{width:auto!important;margin:0}
+/* compte rendu de contrôle en A5 */
+:is(#pv,.v127-sheet.pv)[data-d=ctlr][data-d]{--t282:10pt}
+.v127-sheet.pv[data-d=ctlr] h2,#pv[data-d=ctlr] h2{font-size:12.5pt!important}
+</style>
+<script id="v332-code">
+/* V332 · contrôle (traitement, ordonnance, bilan), pré-opératoire, précisions des maladies chroniques, renseignements à valider */
+
+/* ---------- ordonnance du contrôle : mêmes cases de prise que la consultation ---------- */
+const prise332=r=>{const f=r.freq||r.p||r.dose||'',p=lire298(f);return p&&p.d.some(Boolean)?p.d.join('|')+'|'+(p.rep||''):f.trim().toLowerCase()};
+const force332=r=>String(r.d||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(comprimes?|comp|cp|gelules?|gel|sachets?|pellicules?|secables?|inj)\b/g,'').replace(/,/g,'.').replace(/[^a-z0-9./%]+/g,'');
+const nommes332=l=>l.filter(r=>String(r?.n||'').trim()).map(unifiedPrescription);
+const sig332=l=>JSON.stringify(nommes332(l).map(r=>[medicationKey(r.n),force332(r),prise332(r)]));
+/* lignes imprimées sur l'ordonnance : toutes, ou seulement les ajouts et changements choisis au contrôle */
+function rows332(l){
+ try{const s=JSON.parse(v('ord_seul')||'null');if(s&&s.sig===sig332(l)){const r=l.filter(x=>s.k.includes(medicationKey(x.n)));if(r.length)return r}}catch{}
+ return l;
+}
+function ordSeul332(visite){
+ const champ=document.getElementById('ord_seul');if(!champ||!visite.rx)return;
+ let x='';
+ if(visite.cf?.ordm332==='nouveau'&&sig332(ORD)===sig332(visite.rx)){
+  const avant=new Map(nommes332(visite.cf.rxBefore||[]).map(r=>[medicationKey(r.n),r]));
+  const k=nommes332(visite.rx).filter(r=>{const a=avant.get(medicationKey(r.n));return !a||force332(a)!==force332(r)||prise332(a)!==prise332(r)}).map(r=>medicationKey(r.n));
+  if(k.length)x=JSON.stringify({sig:sig332(ORD),k});
+ }
+ champ.value=x;
+}
+function peindreLigne332(g){
+ const f=g.querySelector('[data-rx-key="freq"]'),p=lire298(f.value),libre=!!f.value&&!p;
+ if(!(g.contains(document.activeElement)&&document.activeElement.matches('.q310'))){
+  for(const c of g.querySelectorAll('.q310')){c.value=p?.d[+c.dataset.mq]||'';c.classList.toggle('on',!!c.value)}
+  g.querySelector('.rep310').value=p?.rep||'';
+ }
+ const b=g.querySelector('[data-libre]');b.classList.toggle('on',libre);b.setAttribute('aria-pressed',libre);
+ g.classList.toggle('libre302',libre||g.dataset.ouvert302==='1');
+}
+function ligne332(row,i,change,retirer){
+ const el=(t,a,c)=>{const e=document.createElement(t);for(const [k,x] of Object.entries(a||{}))e.setAttribute(k,x);if(c!=null)e.innerHTML=c;return e};
+ const g=el('div',{class:'hta-rx-row rx332','data-i':i});
+ const nom=el('input',{'data-rx-key':'n',placeholder:'Médicament','aria-label':'Médicament',autocomplete:'off'});nom.value=row.n||'';
+ const dose=el('select',{'data-rx-key':'d','aria-label':'Dosage'},dosageOptions(row.n,row.d));
+ const boutons=el('span',{class:'prises332'},boutons298());
+ const libre=el('span',{class:'libre298'});const f=el('input',{'data-rx-key':'freq',placeholder:'Posologie (texte libre)','aria-label':'Posologie',autocomplete:'off'});f.value=row.freq||row.p||'';libre.append(f);
+ let duree=el('select',{'data-rx-key':'t','aria-label':'Durée'},choixDuree298(row.t||''));
+ const sup=el('button',{type:'button',class:'s','aria-label':'Retirer ce médicament',title:'Retirer'},'Retirer');sup.onclick=retirer;
+ g.append(nom,dose,boutons,libre,duree,sup);
+ const poser=(k,x)=>{row[k]=x;if(k==='freq')row.p=x;change()};
+ let precedent=medicationKey(row.n);
+ const nommer=()=>{
+  const cle=medicationKey(nom.value);
+  if(cle!==precedent){precedent=cle;for(const k of ['d','dose','voie','freq','p','t','q','note'])row[k]='';f.value='';row.n=nom.value.trim();dose.innerHTML=dosageOptions(row.n,'');if(duree.tagName==='SELECT')duree.value=''}
+  if(cle&&!row.d&&!row.freq){const a=window.auto332?.(row.n);if(a){poser('d',a.d);if(a.voie)row.voie=a.voie;dose.innerHTML=dosageOptions(row.n,a.d);f.value=a.freq;poser('freq',a.freq);if(duree298()){duree.value=duree298();poser('t',duree298())}peindreLigne332(g)}}
+  else dose.innerHTML=dosageOptions(row.n,row.d);
+ };
+ nom.addEventListener('input',()=>{row.n=nom.value.trim();change();dose.innerHTML=dosageOptions(row.n,row.d)});
+ nom.addEventListener('change',()=>{nommer();change();peindreLigne332(g)});
+ dose.addEventListener('change',()=>poser('d',dose.value));
+ g.addEventListener('input',e=>{
+  const c=e.target;
+  if(c.matches('.q310')){
+   if(/^([.,h]|½5)$/.test(c.value))c.value='½';
+   const n=nombre310(c.value);if(c.value&&!n&&c.value!=='0'&&!/^(\d\/|0[.,]\d?)$/.test(c.value))c.value='';
+   c.classList.toggle('on',!!n);composer();
+  }else if(c===f){poser('freq',f.value.trim());peindreLigne332(g)}
+  else if(c===duree&&c.tagName==='INPUT')poser('t',c.value.trim());
+ });
+ function composer(){
+  const d=[...g.querySelectorAll('.q310')].map(c=>nombre310(c.value));
+  f.value=ecrire298({u:lire298(f.value)?.u||unite310({d:dose.value}),d,rep:g.querySelector('.rep310').value});poser('freq',f.value);
+ }
+ g.addEventListener('change',e=>{
+  const c=e.target;
+  if(c.matches('.rep310'))composer();
+  else if(c===duree&&c.tagName==='SELECT'){
+   if(c.value!=='__autre')return poser('t',c.value);
+   const x=el('input',{'data-rx-key':'t',placeholder:'Durée ou quantité','aria-label':'Durée',autocomplete:'off'});x.value=row.t||'';c.replaceWith(x);duree=x;x.focus();
+  }
+ });
+ g.addEventListener('focusout',e=>{const c=e.target;if(c.matches('.q310')){c.value=nombre310(c.value);c.classList.toggle('on',!!c.value)}});
+ g.querySelector('[data-libre]').onclick=()=>{g.dataset.ouvert302=g.dataset.ouvert302==='1'?'':'1';peindreLigne332(g);if(g.dataset.ouvert302)f.focus()};
+ peindreLigne332(g);
+ return g;
+}
+function rendreRx332(hote,lignes,change,retirer){
+ hote.replaceChildren();
+ if(lignes.length){const t=document.createElement('div');t.className='col332';t.setAttribute('aria-hidden','true');t.innerHTML='<span>Matin</span><span>Midi</span><span>Soir</span><span>Coucher</span>';hote.append(t)}
+ lignes.forEach((r,i)=>hote.append(ligne332(r,i,change,()=>retirer(i))));
+}
+
+/* ---------- bilan complet depuis le contrôle ---------- */
+function tous332(){
+ if(tous332.l)return tous332.l;
+ const specs=new Map(S.find(s=>s.t==='Bilan biologique').f.map(f=>[f[0],f]));
+ const noms={gly:'Glycémie à jeun',ct:'Cholestérol total',ldl:'LDL',hdl:'HDL',rac:'RAC',troponin:'Troponine us',bio_cst:'Sat. transferrine',bio_apob:'ApoB',bio_alb:'Albumine',bio_vitd:'Vitamine D'};
+ const familles=[['Rein et ionogramme',['creat','urea','kali','na','rac','bio_ca','bio_mg','urate']],['Glycémie et lipides',['gly','hba','ct','ldl','hdl','tg','bio_apob','bio_lpa']],
+  ['Cœur et coagulation',['bnp','troponin','inr','bio_bnp','bio_ddim','bio_dig','bio_cpk']],['Sang, foie, thyroïde',['hgb','plt','wbc','crp','ast','alt','tsh','bio_vitd','bio_vgm','ferritin','bio_cst','bio_t4','bio_alb']]];
+ const l=[];
+ for(const [fam,cles] of familles)for(const k of cles){const court=LABOS261.find(x=>x[0]===k),sp=specs.get(k);if(!sp&&!court)continue;
+  l.push([k,noms[k]||court?.[1]||sp[1],court?.[2]??(typeof sp[3]==='string'?sp[3]:''),fam])}
+ return tous332.l=l;
+}
+function fenetreBilan332(R,note,change){
+ const el=(t,c,x,h)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;h?.append(e);return e};
+ const d=el('dialog','v91-dialog bil332');d.setAttribute('aria-label','Bilan biologique du contrôle');
+ const tete=el('div','tete332',null,d);el('h2',null,'Bilan biologique',tete);el('small',null,'Tapez la valeur, ou cochez « N » si normal',tete);
+ const ok=el('button','ok332','Valider',tete);ok.type='button';ok.onclick=()=>d.close();
+ const corps=el('div','corps332',null,d);let fam='',bloc;
+ const peintres=[];
+ for(const [k,nom,u,f] of tous332()){
+  if(f!==fam){fam=f;bloc=el('section',null,null,corps);el('h3',null,f,bloc)}
+  const l=el('div','l332',null,bloc),lab=el('label',null,nom,l),i=el('input',null,null,lab);i.inputMode='decimal';i.dataset.k=k;i.value=R[k]==='normal'?'':R[k]||'';
+  el('span','u332',u,l);
+  const n=el('button','n332','N',l);n.type='button';n.title='Normal';n.setAttribute('aria-label',nom+' normal');
+  const s=el('small','i332','',l);
+  const peindre=N=>{n.setAttribute('aria-pressed',String(R[k]==='normal'));s.textContent=R[k]&&R[k]!=='normal'?(N[k]||''):'';if(k==='creat'&&N.dfg&&R[k]!=='normal')s.textContent=[s.textContent,'DFGe '+N.dfg.join(' · ')].filter(Boolean).join(' · ')};
+  peintres.push(peindre);
+  const maj=()=>{note(k);const N=change();peintres.forEach(p=>p(N))};
+  i.oninput=()=>{const x=i.value.trim();if(x)R[k]=x;else delete R[k];maj()};
+  n.onclick=()=>{if(R[k]==='normal')delete R[k];else{R[k]='normal';i.value=''}maj()};
+ }
+ document.body.append(d);
+ d.addEventListener('close',()=>d.remove());
+ d.showModal();const N=change();peintres.forEach(p=>p(N));
+ corps.querySelector('input').focus();
+}
+
+/* ---------- pré-opératoire ---------- */
+const PREOP332='Pas de contre-indication cardiaque à la chirurgie ni à l’anesthésie générale';
+const preop332=()=>/pr[ée][- ]?op[ée]ratoire|pr[ée]-?op\b|avant (une )?(chirurgie|intervention|anesth)/i.test([v('mcp'),v('motif'),motifTxt()].join(' '));
+const decide332=()=>(lireDec308(v('decision_json')).c.apt||[]).some(x=>/contre-indication.*chirurgie/i.test(x)||x==='Contre-indication temporaire');
+function validerPreop332(){
+ const champ=document.getElementById('decision_json');let d;try{d=JSON.parse(champ.value||'{}')}catch{d={}}
+ d.c=d.c||{};d.c.apt=[...(d.c.apt||[]),PREOP332];for(const [k,x] of [['prec',{}],['l',''],['a',{}],['off',[]],['n',{}]])if(d[k]===undefined)d[k]=x;
+ champ.value=JSON.stringify(d);for(const t of ['input','change'])champ.dispatchEvent(new Event(t,{bubbles:true}));up();
+}
+function bandeauPreop332(hote,apres){
+ hote.querySelector(':scope>.preop332')?.remove();
+ if(window.cardioArchiveReadOnly||!preop332()||decide332())return;
+ const b=document.createElement('div');b.className='preop332';
+ const s=document.createElement('span');s.textContent='Bilan pré-opératoire. Ajouter à la décision : « '+PREOP332+' » ?';
+ const o=document.createElement('button');o.type='button';o.textContent='Valider';o.onclick=e=>{e.preventDefault();b.remove();apres()};
+ b.append(s,o);hote.prepend(b);
+}
+(()=>{
+ const poser=()=>{
+  const page=document.getElementById('decision-window'),bloc=page?.querySelector('.dec308');if(!bloc||!page.open)return;
+  if(decide332())return page.querySelector('.preop332')?.remove();
+  if(!page.querySelector('.preop332'))bandeauPreop332(bloc,()=>{[...bloc.querySelectorAll('button')].find(b=>b.textContent==='Chirurgie et AG : pas de CI')?.click();if(!decide332())validerPreop332()});
+ };
+ document.addEventListener('toggle',()=>setTimeout(poser),true);
+ document.addEventListener('click',()=>setTimeout(poser,60));
+})();
+
+/* ---------- maladies chroniques : précisions ---------- */
+const PREC332={
+ 'hypertension artérielle':[['essentielle','secondaire','résistante'],['compliquée d’une hypertrophie ventriculaire gauche']],
+ 'diabète de type 2':[['traité par antidiabétiques oraux','sous insuline'],['compliqué']],
+ 'diabète de type 1':[['compliqué']],
+ 'coronaropathie chronique':[['après infarctus du myocarde','sans infarctus'],['revascularisée par angioplastie avec stent','revascularisée par pontage aorto-coronarien','en traitement médical']],
+ 'insuffisance cardiaque chronique':[['à fraction d’éjection réduite','à fraction d’éjection préservée'],['d’origine ischémique','d’origine non ischémique','d’origine valvulaire','d’origine hypertensive','d’origine rythmique']],
+ 'fibrillation atriale':[['paroxystique','persistante','permanente'],['non valvulaire','valvulaire'],['sous anticoagulant']],
+ 'valvulopathie':[{m:['rétrécissement aortique','insuffisance aortique','rétrécissement mitral','insuffisance mitrale','insuffisance tricuspide']},['rhumatismale','dégénérative']],
+ 'prothèse valvulaire':[['mécanique','biologique'],['aortique','mitrale','mitro-aortique'],['sous anticoagulant']],
+ 'cardiomyopathie':[['dilatée','hypertrophique','restrictive','ischémique']],
+ 'stimulateur ou défibrillateur cardiaque':[['de type stimulateur','de type défibrillateur','de resynchronisation']],
+ 'artériopathie des membres inférieurs':[['revascularisée','en traitement médical']],
+ 'accident vasculaire cérébral ancien':[['ischémique','hémorragique'],['avec séquelles','sans séquelles']],
+ 'maladie rénale chronique':[['au stade 3','au stade 4','au stade 5','au stade de dialyse']]
+};
+const morceaux332=t=>{
+ const x=String(t||'').trim(),c=cle272(x),B=Object.keys(PREC332).find(b=>c===cle272(b)||c.startsWith(cle272(b)+' '));
+ if(!B)return {b:null,s:[]};
+ let reste=x.slice(B.length);const s=[];
+ const tous=PREC332[B].flatMap(g=>g.m||g).sort((a,b)=>b.length-a.length);
+ for(const o of tous){const re=new RegExp('(^|[ (])'+o.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?=[ )]|$)');if(re.test(reste)){s.push(o);reste=reste.replace(re,'$1')}}
+ return {b:B,s};
+};
+const base332=t=>{const m=morceaux332(t);return cle272(m.b&&m.s.length?m.b:t)};
+function composer332(B,s){
+ const fin=[],multi=[];
+ for(const g of PREC332[B]){if(g.m)multi.push(...g.m.filter(o=>s.includes(o)));else fin.push(...g.filter(o=>s.includes(o)))}
+ return B+(fin.length?' '+fin.join(' '):'')+(multi.length?' ('+multi.join(' et ')+')':'');
+}
+function precisions332(zone,champ,redessiner){
+ for(const p of parts272(champ.value)){
+  const m=morceaux332(p);if(!m.b)continue;
+  const l=document.createElement('div');l.className='lig272 prec332';
+  const t=document.createElement('b');t.textContent=m.b[0].toUpperCase()+m.b.slice(1);const c=document.createElement('div');c.className='ch272';l.append(t,c);
+  PREC332[m.b].forEach((g,k)=>{
+   if(k){const sep=document.createElement('i');c.append(sep)}
+   for(const o of g.m||g){const b=document.createElement('button');b.type='button';b.className='s p272';b.textContent=o;b.setAttribute('aria-pressed',String(m.s.includes(o)));
+    b.onclick=()=>{let s=m.s.filter(x=>x!==o);if(!m.s.includes(o)){if(!g.m)s=s.filter(x=>!g.includes(x));s.push(o)}
+     champ.value=parts272(champ.value).map(x=>x===p?composer332(m.b,s):x).join(', ');champ.dispatchEvent(new Event('input',{bubbles:true}));champ.dispatchEvent(new Event('change',{bubbles:true}));redessiner()};
+    c.append(b)}
+  });
+  zone.append(l);
+ }
+}
+
+/* ---------- renseignements cliniques : imprimés seulement une fois validés ---------- */
+(()=>{
+ const champ=document.getElementById('bio_rens'),form=document.getElementById('form');if(!champ||!form)return;
+ const cache=document.getElementById('bio_rens_ok');
+ const lab=document.createElement('label');lab.className='rens332';const c=document.createElement('input');c.type='checkbox';lab.append(c,' Ajouter ces renseignements à la demande');
+ champ.before(lab);
+ c.onchange=()=>{cache.value=c.checked?'1':'';for(const t of ['input','change'])cache.dispatchEvent(new Event(t,{bubbles:true}));up()};
+ const avant=window.up;window.up=function(...a){const r=avant.apply(this,a);c.checked=cache.value==='1';return r};
+})();
+
+/* le bouton « Ordonnance » garde toutes les lignes dès que l'ordonnance est modifiée à la main : voir rows332 */
+</script>
+<style id="v333">
+/* V333 · tous les documents en A5 */
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]):is([data-d]){--t282:9.5pt}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) :is(p,td,th){font-size:var(--t282,9.5pt)!important;line-height:1.25!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .pat282 .nom282{font-size:12pt!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .dx282{font-size:10.5pt!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .sch293 p{font-size:6.5pt!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) h2{font-size:12pt!important;margin:0 0 1.5mm!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) :is(h3,h4){font-size:10pt!important;margin:1.8mm 0 1mm!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .hospital-grid{grid-template-columns:13mm minmax(0,1fr) 13mm!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .hospital-logo{width:12mm!important;height:auto!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .hospital-head :is(.arabic,.hospital-name){font-size:9pt!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .hospital-line{font-size:7.5pt!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=cr],[data-d=crConclETT]) .l282 td:first-child{width:34mm!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) .l282 td:first-child{width:34mm!important}
+:is(#pv,.pv,#doc-archive-preview) .dg293a :is(td,th):first-child{width:24mm!important}
+:is(#pv,.pv,#doc-archive-preview):is([data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv]) svg{max-height:46mm!important;max-width:100%!important;height:auto}
+:is(#pv,.pv,#doc-archive-preview)[data-d=am] :is(td,th){font-size:8.5pt!important;padding:1px 2px!important;height:auto!important;line-height:1.2!important}
+:is(#pv,.pv,#doc-archive-preview)[data-d=am] :is(p,li){font-size:8.5pt!important;margin:1px 0!important;line-height:1.3!important}
+/* un long document continue sur la page suivante au lieu de la laisser blanche */
+@media print{
+ :is(#pv,.pv):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) :is(div,section,table:not(.pat282,.al282,.cc282),tbody){break-inside:auto!important}
+ :is(#pv,.pv):is([data-d=cr],[data-d=crConclETT],[data-d=ett],[data-d=ts],[data-d=mia],[data-d=miv],[data-d=tv],[data-d=ctlr]) tr{break-inside:avoid!important}
+}
+</style>
+<script id="v333-code">
+/* V333 · examens et automesure réduits pour tenir sur une page A5 quand le dépassement est petit */
+(()=>{
+ const DOCS333=['ett','ts','mia','miv','tv','am','bio','rdv'];
+ addEventListener('beforeprint',()=>{
+  for(const el of document.querySelectorAll('#pv,#doc-archive-preview,#v127-print>.pv')){
+   if(!DOCS333.includes(el.dataset.d)||!el.firstElementChild)continue;
+   const lot=!!el.closest('#v127-print');
+   /* impression d’un examen seul : la mise en page paginée (V282) resserre déjà */
+   if(!lot&&['ett','ts','mia','miv','tv'].includes(el.dataset.d))continue;
+   const z=onePageScale(el,el.dataset.d,'a5');
+   if(z<1&&z>=.81){el.style.zoom=z;el.dataset.z333='1'}
+  }
+ });
+ addEventListener('afterprint',()=>{for(const el of document.querySelectorAll('[data-z333]')){el.style.zoom='';delete el.dataset.z333}});
+})();
+</script>
+<style id="v334">
+#print-ett-only{display:none!important}
+.pv[data-d=rdv] h4{font-size:10.5pt;margin:3mm 0 2mm;padding-bottom:1mm;border-bottom:.8pt solid #000;color:#000;text-align:left}
+.pv[data-d=rdv] .inf325{width:100%;border-collapse:collapse;color:#000}
+.pv[data-d=rdv] .inf325 td{border:1px solid #000;padding:1.6mm 2.5mm!important;font-size:10.5pt!important;vertical-align:middle}
+.pv[data-d=rdv] .inf325 td:last-child{width:52%;text-align:right;white-space:nowrap}
+.pv[data-d=rdv] .inf325 i{display:inline-block;width:3.6mm;height:3.6mm;border:1.2pt solid #000;margin-right:2.5mm;vertical-align:-.5mm}
+.pv[data-d=rdv] .rem325{font-size:10.5pt!important;margin-top:3mm!important}
+.pv[data-d=rdv] .cons334{columns:2;column-gap:6mm;margin-top:4mm;border-top:.8pt solid #000;padding-top:2mm}
+.pv[data-d=rdv] .cons334 *{font-size:8.5pt!important;line-height:1.35!important;margin:0 0 .6mm!important;break-inside:avoid}
+.pv[data-d=rdv] .cons334 h3{font-size:9.5pt!important;margin-top:1.5mm!important;border:0!important;border-bottom:.6pt solid #000!important;border-radius:0!important;background:none!important;padding:0 0 .6mm!important;text-align:right!important;break-after:avoid}
+</style>
+<style id="v336">
+.ar336{font-family:Arial,"Segoe UI",Tahoma,sans-serif;font-weight:700}
+@media screen{#documents-window .bio336{border-bottom:1px solid var(--bd);padding-bottom:8px}}
+</style>
+<style id="v337">
+@media screen{
+#registre.stat337 :is(.reg-tools,.reg-table,#vue325,#reg-count,#reg-clear),#registre:not(.stat337) #vue337{display:none!important}
+#registre.stat337 .reg-foot{display:flex}#registre.stat337 #reg-resume{margin-left:auto}
+#vue337 .barre337{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+#vue337 .barre337 label{display:flex;gap:6px;align-items:center;color:var(--mu)}#vue337 .barre337 input{width:auto;margin:0}
+#vue337 button.p325[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--card)}
+.dates337{color:var(--mu);margin-left:6px}
+.tete337{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.tete337>div,.c337{border:1px solid var(--bd);border-radius:10px;background:var(--card);padding:10px 14px}
+.tete337 b{display:block;font-size:28px;line-height:1.15;color:var(--tx)}.tete337 span{color:var(--mu);font-size:13.5px}
+.c337 h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:15px;color:var(--tx)}.c337 h3 small{color:var(--mu);font-weight:400}
+.pas337{margin-left:auto;display:flex;gap:4px}#vue337 .pas337 button{padding:3px 10px;font-size:13px}
+.t337{display:flex;gap:6px;align-items:flex-end;border-bottom:0;overflow-x:auto}
+.col337{flex:1 1 0;min-width:30px;max-width:74px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.col337 b{font-size:13px;color:var(--tx);min-height:18px}.col337 i{width:min(24px,70%);background:var(--ac);border-radius:4px 4px 0 0}
+.col337 span{width:calc(100% + 6px);text-align:center;border-top:1px solid var(--bd);padding-top:4px;font-size:12px;color:var(--mu);white-space:nowrap}
+.col337:hover i{filter:brightness(1.18)}
+.g337{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px;align-items:start}.pile337{display:grid;gap:12px}
+#vue337 .b337{display:grid;grid-template-columns:minmax(120px,210px) minmax(60px,1fr) 40px 48px;gap:10px;align-items:center;width:100%;margin:0;padding:4px 6px;border:0;border-radius:6px;background:transparent;color:var(--tx);font:inherit;font-size:14px;text-align:left}
+#vue337 button.b337{cursor:pointer}#vue337 button.b337:hover,#vue337 button.b337[aria-expanded=true]{background:var(--ac2)}
+.b337 .f337 i{display:block;height:12px;min-width:3px;background:var(--ac);border-radius:0 4px 4px 0}
+.b337 b{text-align:right}.b337 .pc337{text-align:right;color:var(--mu);font-size:13px}
+.vide337{margin:6px;color:var(--mu);font-size:13px}
+.liste337{max-height:320px;overflow:auto}
+#vue337 .l337{display:flex;justify-content:space-between;gap:10px;width:100%;margin:0;padding:6px;border:0;border-bottom:1px solid var(--bd);border-radius:0;background:transparent;color:var(--tx);font:inherit;font-size:14px;cursor:pointer}
+#vue337 .l337 b{color:var(--ac)}#vue337 .l337 span{color:var(--mu)}#vue337 .l337:hover{background:var(--ac2)}
+}
+@media screen and (max-width:820px){.g337{grid-template-columns:minmax(0,1fr)}}
+</style>
 </body></html>
